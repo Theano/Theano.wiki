@@ -10,6 +10,8 @@ Please feel free to add to this list!
 * [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [pymc-theano](https://github.com/apatil/pymc-theano): Experimental Theano-based PyMC implementation.
+* [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
+* [hyperopt](https://github.com/jaberg/hyperopt): distributed hyper-parameter optimization framework. Some optimization algorithms and models use Theano. Uses MonteTheano.
 
 ### Toolkits / ops
 
