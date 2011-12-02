@@ -1,5 +1,3 @@
-## Libraries and other projects using Theano
-
 Please feel free to add to this list!
 
 ### Tutorials and sample code
