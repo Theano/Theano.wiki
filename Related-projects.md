@@ -19,6 +19,7 @@ Please feel free to add to this list!
 
 
 ### Github Search
-In case you don't find what you want, you can use github search to try to find other Theano related stuff. Don't forget that this don't find everything.
 
-* [Github Theano Search](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
+Didn't find what you were looking for? Try a github search:
+
+* [Search github for 'Theano'](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
