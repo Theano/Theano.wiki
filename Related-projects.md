@@ -18,3 +18,7 @@ Please feel free to add to this list!
 * [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): Convolution ops.
 
 
+### Github Search
+In case you don't find what you want, you can use github search to try to find other Theano related stuff. Don't forget that this don't find everything.
+
+* [Github Theano Search](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
