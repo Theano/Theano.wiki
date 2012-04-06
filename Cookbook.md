@@ -12,6 +12,7 @@ Theano works well if you can express your result in terms of operations that The
 
 #### Boilerplate
 All of the examples below assume that this code has been executed:
+
 ```python
 import theano.compile.mode
 import theano.scalar
@@ -35,6 +36,7 @@ def _is_symbolic(v, kw):
 #### Simple Example: LegendreP
 
 Here is a simple example of this approach teaching Theano about the [LegendreP function](http://en.wikipedia.org/wiki/Legendre_function)
+
 ```python
 import scipy.special
 
@@ -72,6 +74,7 @@ legendre_P = Elemwise(legendre_P_scalar)
 The `theano.tensor.Elemwise` wrapper converts the scalar Op to a tensor Op that can be applied to arrays for example.  (I don't have a deep understanding about what is needed here yet: someone please explain or point my to the best documentation about this.  Why can one not just work with the scalar op?)  My wrapper makes one modification to the `__call__` method: it calls the underlying numerical routine directly if numbers are passed as arguments.  I find this useful for interactive work and testing.  (Will this muck up any optimizations or other behaviour?)
 
 Here is an example of the usage:
+
 ```python
 >>> alpha, x = theano.tensor.dscalars(['alpha', 'x'])
 >>> _P = legendre_P(alpha,x)
@@ -165,7 +168,9 @@ class UnaryScalarOp(theano.scalar.UnaryScalarOp):
                 for _n in names]
         return theano.function(vars, op(*vars), mode=self._compile_mode)
 ```
+
 Here is an example of using this code:
+
 ```python
 >>> def _f(x, d=0):
 ...     r"""Here is our function.  Assume this is some numerical computation that
@@ -224,6 +229,7 @@ class InverseUnaryScalarOp(UnaryScalarOp):
         return [self.df(x).__rdiv__(gz)]
 ```
 Here is an example of using this.  Note: this code uses the definition of `_f(x) = sinh(x)` from the previous example and shows how to wrap the inverse.
+
 ```python
 >>> def _finv(x):
 ...     r"""Here is the inverse to the previous function `_f`.  We assume
@@ -245,13 +251,17 @@ Here is an example of using this.  Note: this code uses the definition of `_f(x)
  array(0.7071067811865475),
  array(-0.3535533905932737)]
 ```
+
 Here is the result using Maple:
+
 ```maple
 > [arcsinh, D(arcsinh), D(D(arcsinh))](1.0);                        
                   [0.8813735870, 0.7071067814, -0.3535533909]
 ```
+
 ### Polynomial
 The goal here is to make a polynomial that can accept an arbitrary set of coefficients _at runtime_.  There is some [example code showing how to do this with `scan`](http://deeplearning.net/software/theano/cifarSC2011/advanced_theano.html?highlight=polynomial) but unfortunately this fails when derivatives are computed (see [this thread](http://groups.google.com/group/theano-users/browse_thread/thread/f35846f8bcefc4e6/f01ab5f5d10c706e?lnk=gst&q=forbes#f01ab5f5d10c706e).  Here is my work-around until this is fixed.
+
 ```python
 class Polynomial(theano.Op):
     r"""Theano wrapper for polynomials.
