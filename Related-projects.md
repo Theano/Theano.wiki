@@ -11,11 +11,11 @@ Please feel free to add to this list!
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [pymc-theano](https://github.com/apatil/pymc-theano): Experimental Theano-based PyMC implementation.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
-* [hyperopt](https://github.com/jaberg/hyperopt): distributed hyper-parameter optimization framework. Some optimization algorithms and models use Theano. Uses MonteTheano.
+* [PyAutoDiff](https://github.com/jaberg/pyautodiff): Automatic differentiation for NumPy code.
 
 ### Toolkits / ops
 
-* [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): Convolution ops.
+* [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): A GPU-friendly 3D convolution implementation based on Conv2D.
 
 
 ### Github Search
