@@ -1,3 +1,32 @@
+= Overview =
+
+I've broken this guide into two steps:  (1)  installing PyCuda and dependencies and (2) installing Theano.  After (1) is done, (2) is relatively trivial.  Testing (1) also gives a "baseline" test that Cuda is working.
+
+= Some Installation Debugging Tips =
+```sh
+# under MinGW or cygwin:
+% file /path/to/exe               # determine architecture of exe
+% echo $PATH | sed -i "s|:|\\n|g" # display elements of $PATH one line at a time
+```
+
+= Install MingW =
+
+This is needed for the "Install Theano" steps, but I have it before PyCuda because having a unix-like shell is really useful for some debugging and editing tasks.  Similarly, I recommend having cygwin around, but I'm not going to layout those instructions.
+
+* Install MingW and upgrade the gcc (see: [http://www.mingw.org/wiki/Getting_Started])
+ 
+I had to upgrade my gcc from gcc-4.5.x to gcc-4.7.x.  You might not need to do that if the current mingw installer pulls the latest version for you.  If you do need to upgrade, you can do this after starting MingW (from [http://mingw-users.1079350.n2.nabble.com/MinGW-GCC-4-6-1-released-td6795171.html]):
+
+```sh
+# at the MingW prompt
+% mingw-get update
+% mingw-get upgrade gcc
+```
+
+Also, we'll need Fortran (although, I currently skip the "build openBLAS" step in this guide):
+:4. mingw-get install gcc-fortran
+
+
 = Install and Test PyCuda =
 
 Ok, this page described how I got !PyCuda working on Windows.  Theano ''can'' integrate with !PyCuda but it may or may not be necessary.  !PyCuda can also be used in conjuction with !numpy to get GPU computing without using Theano.  There are trade-offs with that approach (less library complexity by removing Theano from the software stack; more implementation difficulty in numerics and manual GPU tasking).
@@ -8,7 +37,7 @@ These instructions build a 32-bit pycuda library.  There is a small change (in s
 
 Anyway, here's the overview of steps and then details.
 
-# Download and install Python, !NumPy, NVIDIA CUDA support, Visual Studio, and git.
+# Download and install Python, !NumPy, NVIDIA CUDA support, Visual Studio (2010), and git.
 # Fix python's distutils.
 # Download pycuda source.
 # Configure, build and install pycuda source.
@@ -17,16 +46,15 @@ Anyway, here's the overview of steps and then details.
 And on to the details:
 
 1. Most of this should be "old hat".  But here are most of the packages for step 1:
-* http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi
-* http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download
-* http://git-scm.com/download/win
-* http://developer.download.nvidia.com/compute/cuda/4_2/rel/sdk/gpucomputingsdk_4.2.9_win_64.exe
-* http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe  
-* http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi
+* [http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi]
+* [http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download]
+* [http://git-scm.com/download/win]
+* [http://developer.download.nvidia.com/compute/cuda/4_2/rel/sdk/gpucomputingsdk_4.2.9_win_64.exe]
+* [http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe]
+* [http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi]
 
-2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py (/cygdrive/c is the same as c:\) and add after line 641 (which reads ''ld_args.append ('/IMPLIB:' + implib_file)'') a new line which reads ''ld_args.append('/MANIFEST')''.  Note, the new line should be at the same indentation level as line 641.
-{{{
-#!diff
+2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py (/cygdrive/c is the same as c:\) and add after line 641 (which reads ''ld_args.append (<nowiki>'/IMPLIB:'</nowiki> + implib_file)'') a new line which reads ''ld_args.append(<nowiki>'/MANIFEST'</nowiki>)''.  Note, the new line should be at the same indentation level as line 641.
+```diff
 $ diff -u msvc9compiler.py msvc9compiler.py~
 --- msvc9compiler.py    2012-07-20 12:09:22.322208600 -0400
 +++ msvc9compiler.py~   2011-03-08 08:46:42.000000000 -0500
@@ -38,7 +66,7 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
 
              # Embedded manifests are recommended - see MSDN article titled
              # "How to: Embed a Manifest Inside a C/C++ Application"
-}}}
+```
 
 3. Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
 * http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
@@ -47,8 +75,7 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
 * Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
 * Execute 'python configure.py'.
 * Edit the newly created ./siteconf.py to read:
-{{{
-#!python
+```python
 BOOST_INC_DIR = []
 BOOST_LIB_DIR = []
 BOOST_COMPILER = 'gcc43'
@@ -67,14 +94,15 @@ CURAND_LIB_DIR = ['${CUDA_ROOT}/lib/Win32']
 CURAND_LIBNAME = ['curand']
 CXXFLAGS = ['/EHsc']
 LDFLAGS = ['/FORCE']
-}}}
-#* Execute the following command (in the VS2010 cmd prompt): set VS90COMNTOOLS=%VS100COMNTOOLS%
-#* Excecute:  python setup.py build
-#* Execute:  python setup.py install
-
+```
+* Execute the following command (in the VS2010 cmd prompt): 
+```bash
+set VS90COMNTOOLS=%VS100COMNTOOLS%
+python setup.py build
+python setup.py install
+```
 5. Execute the following sample code to verify everything works:
-{{{
-#!python
+```python
 # from: http://documen.tician.de/pycuda/tutorial.html
 import pycuda.gpuarray as gpuarray
 import pycuda.driver as cuda
@@ -84,12 +112,58 @@ a_gpu = gpuarray.to_gpu(numpy.random.randn(4,4).astype(numpy.float32))
 a_doubled = (2*a_gpu).get()
 print a_doubled
 print a_gpu
+```
+
+= Install and Test Theano =
+
+
+Now, as a change from the old Theano install wiki page, we're skipping the OpenBLAS step.  That may be more important than I think, but I haven't confirmed that I've made that step work successfully (yet).
+
+Next up:
+
+Open up a git-bash shell and execute git clone git://github.com/Theano.  Now we have to do a slight code edit to theano/sandbox/cuda/nvcc_compiler.py [there is a bug in the flag parsing routines, so we have to hard code this].
+
+{{{
+#!diff
+diff --git a/theano/sandbox/cuda/nvcc_compiler.py b/theano/sandbox/cuda/nvcc_com
+index 4a59da8..f4ed4e8 100644
+--- a/theano/sandbox/cuda/nvcc_compiler.py
++++ b/theano/sandbox/cuda/nvcc_compiler.py
+@@ -201,7 +201,7 @@ class NVCC_compiler(object):
+         preargs2 = [pa for pa in preargs
+                     if pa not in preargs1]  # other arguments
+
+-        cmd = [nvcc_path, '-shared', '-g'] + preargs1
++        cmd = [nvcc_path, '-shared', '-g', '-m32'] + preargs1
+         if config.nvcc.compiler_bindir:
+             cmd.extend(['--compiler-bindir', config.nvcc.compiler_bindir])
 }}}
 
-== Debugging Tips ==
+Now, in your home directory (e.g., C:\Users\<you>\), create a file called .theanorc.  Be careful using notepad, it can cause problems with Unix style line breaks (either get cygwin and use emacs, use Wordpad, or perhaps a code editor from Visual Studio or Eclipse or dev-c++).  Make sure it contains:
+
 {{{
 #!sh
-# under MinGW or cygwin:
-% file /path/to/exe               # determine architecture of exe
-% echo $PATH | sed -i "s|:|\\n|g" # display elements of $PATH one line at a time
+$ more .theanorc
+[global]
+device = gpu
+
+[nvcc]
+compiler_bindir=C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin
+# flags=-m32 # we have this hard coded for now
+
+[blas]
+ldflags =
+# ldflags = -lopenblas # placeholder for openblas support
 }}}
+
+Now to test.  Start up a mingw command promp and then the python interpreter (i.e., in mingw type 'python').  Then, verify that the following gives no errors when executed.
+{{{
+#!python
+import theano
+}}}
+
+And lastly, attempt to run xxx.py  [-->I'm going to put a small test script in the repo<--].
+
+Here's the theano-users thread where I tried to hash out many of these problems.  The thread has a number of links to other materials I used in solving hurdles along the way:
+
+https://groups.google.com/forum/?fromgroups#!msg/theano-users/pAu1rgUryC4/PlIhBRWDCaoJ
