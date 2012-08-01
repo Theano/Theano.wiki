@@ -16,15 +16,15 @@ Anyway, here's the overview of steps and then details.
 
 And on to the details:
 
-# Most of this should be "old hat".  But here are most of the packages for step 1:
-#* http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi
-#* http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download
-#* http://git-scm.com/download/win
-#* http://developer.download.nvidia.com/compute/cuda/4_2/rel/sdk/gpucomputingsdk_4.2.9_win_64.exe
-#* http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe  
-#* http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi
+1. Most of this should be "old hat".  But here are most of the packages for step 1:
+* http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi
+* http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download
+* http://git-scm.com/download/win
+* http://developer.download.nvidia.com/compute/cuda/4_2/rel/sdk/gpucomputingsdk_4.2.9_win_64.exe
+* http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe  
+* http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi
 
-# Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py ![/cygdrive/c is the same as c:\] and add after line 641 (which reads ''ld_args.append ('/IMPLIB:' + implib_file)'') a new line which reads ''ld_args.append('/MANIFEST')''.  Note, the new line should be at the same indentation level as line 641.
+2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py (/cygdrive/c is the same as c:\) and add after line 641 (which reads ''ld_args.append ('/IMPLIB:' + implib_file)'') a new line which reads ''ld_args.append('/MANIFEST')''.  Note, the new line should be at the same indentation level as line 641.
 {{{
 #!diff
 $ diff -u msvc9compiler.py msvc9compiler.py~
@@ -40,13 +40,13 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
              # "How to: Embed a Manifest Inside a C/C++ Application"
 }}}
 
-# Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
-#* http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
+3. Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
+* http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
 
-# Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
-#* Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
-#* Execute 'python configure.py'.
-#* Edit the newly created ./siteconf.py to read:
+4. Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
+* Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
+* Execute 'python configure.py'.
+* Edit the newly created ./siteconf.py to read:
 {{{
 #!python
 BOOST_INC_DIR = []
@@ -72,7 +72,7 @@ LDFLAGS = ['/FORCE']
 #* Excecute:  python setup.py build
 #* Execute:  python setup.py install
 
-# Execute the following sample code to verify everything works:
+5. Execute the following sample code to verify everything works:
 {{{
 #!python
 # from: http://documen.tician.de/pycuda/tutorial.html
