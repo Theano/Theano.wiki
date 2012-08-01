@@ -4,3 +4,4 @@ Items of interest:
 
 * [Cookbook](wiki/Cookbook)
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
+* WindowsInstallation
