@@ -1,1 +1,0 @@
-Place holder for notes about installing Theano on Windows.
