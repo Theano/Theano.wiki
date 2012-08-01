@@ -8,11 +8,11 @@ These instructions build a 32-bit pycuda library.  There is a small change (in s
 
 Anyway, here's the overview of steps and then details.
 
- # Download and install Python, !NumPy, NVIDIA CUDA support, Visual Studio, and git.
- # Fix python's distutils.
- # Download pycuda source.
- # Configure, build and install pycuda source.
- # Test pycuda installation.
+# Download and install Python, !NumPy, NVIDIA CUDA support, Visual Studio, and git.
+# Fix python's distutils.
+# Download pycuda source.
+# Configure, build and install pycuda source.
+# Test pycuda installation.
 
 And on to the details:
 
@@ -24,7 +24,7 @@ And on to the details:
 #* http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe  
 #* http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi
 
-2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py ![/cygdrive/c is the same as c:\] and add after line 641 (which reads ''ld_args.append ('/IMPLIB:' + implib_file)'') a new line which reads ''ld_args.append('/MANIFEST')''.  Note, the new line should be at the same indentation level as line 641.
+# Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py ![/cygdrive/c is the same as c:\] and add after line 641 (which reads ''ld_args.append ('/IMPLIB:' + implib_file)'') a new line which reads ''ld_args.append('/MANIFEST')''.  Note, the new line should be at the same indentation level as line 641.
 {{{
 #!diff
 $ diff -u msvc9compiler.py msvc9compiler.py~
@@ -40,13 +40,13 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
              # "How to: Embed a Manifest Inside a C/C++ Application"
 }}}
 
-3. Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
-  * http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
+# Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
+#* http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
 
-4. Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
- * Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
- * Execute 'python configure.py'.
- * Edit the newly created ./siteconf.py to read:
+# Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
+#* Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
+#* Execute 'python configure.py'.
+#* Edit the newly created ./siteconf.py to read:
 {{{
 #!python
 BOOST_INC_DIR = []
@@ -68,11 +68,11 @@ CURAND_LIBNAME = ['curand']
 CXXFLAGS = ['/EHsc']
 LDFLAGS = ['/FORCE']
 }}}
- * Execute the following command (in the VS2010 cmd prompt): set VS90COMNTOOLS=%VS100COMNTOOLS%
- * Excecute:  python setup.py build
- * Execute:  python setup.py install
+#* Execute the following command (in the VS2010 cmd prompt): set VS90COMNTOOLS=%VS100COMNTOOLS%
+#* Excecute:  python setup.py build
+#* Execute:  python setup.py install
 
-5. Execute the following sample code to verify everything works:
+# Execute the following sample code to verify everything works:
 {{{
 #!python
 # from: http://documen.tician.de/pycuda/tutorial.html
