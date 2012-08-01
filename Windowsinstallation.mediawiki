@@ -9,35 +9,31 @@ I've broken this guide into two steps:  (1)  installing PyCuda and dependencies 
 % echo $PATH | sed -i "s|:|\\n|g" # display elements of $PATH one line at a time
 ```
 
-= Install MingW =
+= Install MingW (and upgrade gcc) =
 
-This is needed for the "Install Theano" steps, but I have it before PyCuda because having a unix-like shell is really useful for some debugging and editing tasks.  Similarly, I recommend having cygwin around, but I'm not going to layout those instructions.
+This is needed for the "Install Theano" steps, but I have it before PyCuda because having a unix-like shell is really useful for some debugging and editing tasks.  Similarly, I recommend having cygwin around, but I'm not going to layout those instructions.  Basic installation of MingW is covered at [http://www.mingw.org/wiki/Getting_Started].
 
-* Install MingW and upgrade the gcc (see: [http://www.mingw.org/wiki/Getting_Started])
- 
-I had to upgrade my gcc from gcc-4.5.x to gcc-4.7.x.  You might not need to do that if the current mingw installer pulls the latest version for you.  If you do need to upgrade, you can do this after starting MingW (from [http://mingw-users.1079350.n2.nabble.com/MinGW-GCC-4-6-1-released-td6795171.html]):
+I had to upgrade my gcc from gcc-4.5.x to gcc-4.7.x.  You might not need to do that if the current mingw installer pulls the latest version for you.  I believe you need the 4.7.x or greater to avoid some compilation errors.  If you do need to upgrade, you can do this after starting MingW (from [http://mingw-users.1079350.n2.nabble.com/MinGW-GCC-4-6-1-released-td6795171.html]):
 
 ```sh
 # at the MingW prompt
 % mingw-get update
 % mingw-get upgrade gcc
+# we also need Fortran for building BLAS
+mingw-get install gcc-fortran
 ```
-
-Also, we'll need Fortran (although, I currently skip the "build openBLAS" step in this guide):
-:4. mingw-get install gcc-fortran
-
 
 = Install and Test PyCuda =
 
-Ok, this page described how I got !PyCuda working on Windows.  Theano ''can'' integrate with !PyCuda but it may or may not be necessary.  !PyCuda can also be used in conjuction with !numpy to get GPU computing without using Theano.  There are trade-offs with that approach (less library complexity by removing Theano from the software stack; more implementation difficulty in numerics and manual GPU tasking).
+Ok, this page described how I got PyCuda working on Windows.  Theano ''can'' integrate with PyCuda but it may or may not be necessary.  PyCuda can also be used in conjuction with numpy to get GPU computing without using Theano.  There are trade-offs with that approach (less library complexity by removing Theano from the software stack; more implementation difficulty in numerics and manual GPU tasking).
 
-While there is an external wiki page on installing !PyCuda [http://wiki.tiker.net/PyCuda/Installation/Windows] it turns out that the directions for installing PyOpenGL [http://wiki.tiker.net/PyOpenCL/Installation/Windows] are closer to the mark.  I'll reproduce the important pieces here.
+While there is an external wiki page on installing PyCuda [http://wiki.tiker.net/PyCuda/Installation/Windows] it turns out that the directions for installing PyOpenGL [http://wiki.tiker.net/PyOpenCL/Installation/Windows] are closer to the mark (mainly because they are more recently updated, I think).  The important pieces are listed here.
 
-These instructions build a 32-bit pycuda library.  There is a small change (in siteconf.py, below, change Win32 to x64) to build for 64-bit, but while this seems to make progress as far as !PyCuda, it fails for theano (as of JK's comments on 2012-07-31).
+These instructions build a 32-bit pycuda library.  There is a small change (in siteconf.py, below, change Win32 to x64) to build for 64-bit, but while this seems to make progress as far as PyCuda, it fails for theano (as of JK's comments on 2012-07-31).
 
 Anyway, here's the overview of steps and then details.
 
-# Download and install Python, !NumPy, NVIDIA CUDA support, Visual Studio (2010), and git.
+# Download and install Python, NumPy, NVIDIA CUDA support, Visual Studio (2010), and git.
 # Fix python's distutils.
 # Download pycuda source.
 # Configure, build and install pycuda source.
@@ -45,7 +41,7 @@ Anyway, here's the overview of steps and then details.
 
 And on to the details:
 
-1. Most of this should be "old hat".  But here are most of the packages for step 1:
+1. Most of this should be "old hat".  But here are most of the packages for need for PyCuda:
 * [http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi]
 * [http://sourceforge.net/projects/numpy/files/NumPy/1.6.2/numpy-1.6.2-win32-superpack-python2.7.exe/download]
 * [http://git-scm.com/download/win]
@@ -53,7 +49,9 @@ And on to the details:
 * [http://developer.download.nvidia.com/compute/cuda/4_2/rel/drivers/devdriver_4.2_winvista-win7_64_301.27_notebook.exe]
 * [http://developer.download.nvidia.com/compute/cuda/4_2/rel/toolkit/cudatoolkit_4.2.9_win_64.msi]
 
-2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py (/cygdrive/c is the same as c:\) and add after line 641 (which reads ''ld_args.append (<nowiki>'/IMPLIB:'</nowiki> + implib_file)'') a new line which reads ''ld_args.append(<nowiki>'/MANIFEST'</nowiki>)''.  Note, the new line should be at the same indentation level as line 641.
+2. Now, open /cygdrive/c/Python27/lib/distutils/msvc9compiler.py (/cygdrive/c is the same as c:\; if you installed python somewhere else, locate it and find the corresponding file).  After line 641 (which reads ''ld_args.append (<nowiki>'/IMPLIB:'</nowiki> + implib_file)''), add a new line which reads ''ld_args.append(<nowiki>'/MANIFEST'</nowiki>)''.  The new line should be at the same indentation level as line 641.  
+
+Note, the following diff is from the new version to the old version.  You want to add the line marked <nowiki>-</nowiki>.
 ```diff
 $ diff -u msvc9compiler.py msvc9compiler.py~
 --- msvc9compiler.py    2012-07-20 12:09:22.322208600 -0400
@@ -69,7 +67,7 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
 ```
 
 3. Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
-* http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f
+* [http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f]
 
 4. Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
 * Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
@@ -95,7 +93,7 @@ CURAND_LIBNAME = ['curand']
 CXXFLAGS = ['/EHsc']
 LDFLAGS = ['/FORCE']
 ```
-* Execute the following command (in the VS2010 cmd prompt): 
+* Execute the following command at the VS2010 cmd prompt: 
 ```bash
 set VS90COMNTOOLS=%VS100COMNTOOLS%
 python setup.py build
@@ -116,15 +114,17 @@ print a_gpu
 
 = Install and Test Theano =
 
+(Note:  I'm currently skipping the OpenBLAS step.)
 
-Now, as a change from the old Theano install wiki page, we're skipping the OpenBLAS step.  That may be more important than I think, but I haven't confirmed that I've made that step work successfully (yet).
+Open up a git-bash shell and execute:
+```sh
+# from git-bash shell
+% git clone git://github.com/Theano.
+```
 
-Next up:
-
-Open up a git-bash shell and execute git clone git://github.com/Theano.  Now we have to do a slight code edit to theano/sandbox/cuda/nvcc_compiler.py [there is a bug in the flag parsing routines, so we have to hard code this].
-
-{{{
-#!diff
+(I believe the following is fixed in HEAD as of 2012-08-01:)
+Now we have to do a slight code edit to theano/sandbox/cuda/nvcc_compiler.py [there is a bug in the flag parsing routines, so we have to hard code this].
+```diff
 diff --git a/theano/sandbox/cuda/nvcc_compiler.py b/theano/sandbox/cuda/nvcc_com
 index 4a59da8..f4ed4e8 100644
 --- a/theano/sandbox/cuda/nvcc_compiler.py
@@ -137,11 +137,11 @@ index 4a59da8..f4ed4e8 100644
 +        cmd = [nvcc_path, '-shared', '-g', '-m32'] + preargs1
          if config.nvcc.compiler_bindir:
              cmd.extend(['--compiler-bindir', config.nvcc.compiler_bindir])
-}}}
+```
 
 Now, in your home directory (e.g., C:\Users\<you>\), create a file called .theanorc.  Be careful using notepad, it can cause problems with Unix style line breaks (either get cygwin and use emacs, use Wordpad, or perhaps a code editor from Visual Studio or Eclipse or dev-c++).  Make sure it contains:
 
-{{{
+```
 #!sh
 $ more .theanorc
 [global]
@@ -154,15 +154,16 @@ compiler_bindir=C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin
 [blas]
 ldflags =
 # ldflags = -lopenblas # placeholder for openblas support
-}}}
+```
 
 Now to test.  Start up a mingw command promp and then the python interpreter (i.e., in mingw type 'python').  Then, verify that the following gives no errors when executed.
-{{{
-#!python
+```python
 import theano
-}}}
+```
 
-And lastly, attempt to run xxx.py  [-->I'm going to put a small test script in the repo<--].
+And lastly, attempt to run a small theano based python script.  Verify that it works as expected.
+
+= Other Resources =
 
 Here's the theano-users thread where I tried to hash out many of these problems.  The thread has a number of links to other materials I used in solving hurdles along the way:
 
