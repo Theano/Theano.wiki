@@ -12,6 +12,7 @@ Please feel free to add to this list!
 * [pymc-theano](https://github.com/apatil/pymc-theano): Experimental Theano-based PyMC implementation.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
 * [PyAutoDiff](https://github.com/jaberg/pyautodiff): Automatic differentiation for NumPy code.
+* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge witch also try to statically schedule the operation onto heterogeneous hardware.
 
 ### Toolkits / ops
 
