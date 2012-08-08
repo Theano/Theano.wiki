@@ -8,6 +8,7 @@ Please feel free to add to this list!
 
 * [pylearn](https://github.com/lisa-lab/pylearn): A machine learning library.
 * [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
+* [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [pymc-theano](https://github.com/apatil/pymc-theano): Experimental Theano-based PyMC implementation.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
