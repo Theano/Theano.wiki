@@ -31,6 +31,7 @@ Documentation
  * New installation instructions for Windows using EPD (Pascal L.)
  * Revisions of Theano tutorial and addition of exercices to it. (Eric L.)
  * New tutorial on Sparse variable. (Nicolas B.)
+   http://www.deeplearning.net/software/theano/tutorial/sparse.html
 
 Interface changes
  * In 0.5, we removed the deprecated sharedvar.value property.
@@ -68,6 +69,10 @@ Speed up
    There is a new Theano flags `openmp` to allow/disallow openmp op.
    If you blas is parallelized, this flag won't affect it, but the
    env variable will.
+
+Buildbot
+ * Now we use http://travis-ci.org/ to run all CPU tests with the default mode on all Pull Requests.
+   This should make the trunk more stable. (Fredric B.)
 
 New Features
  * debugprint new param ids=["CHAR", "id", "int", ""]
@@ -164,3 +169,4 @@ Crash Fix
  * Fix crash on GPU when the GpuSubtensor didn't put the right stride
    when the results tensor had a dimensions with size of 1. (Pascal L,
    reported Graham T.)
+ * Fix scan crash that made it not run on the GPU in one case. (Guillaume D.)
