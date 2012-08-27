@@ -1,8 +1,17 @@
 Updates in the Trunk since the last release up to
 git log -p rel-0.5...
-3ef4a040c6a58ab4246e8ada429cbca9ee4527c4 merge 16 august
+git log -p rel-0.5... |grep Merge|less
+3ef4a040c6a58ab4246e8ada429cbca9ee4527c4 merge #857 August 16th
+d52fc2e53b329cb4d82f3fde3449127bba8b64f8 merge #889 August 27th
+
+ * Make theano.grad able to differentiate between not implementedg and undefined grad.
+   Op.grad function should return theano.gradient.{grad_not_implemented,grad_undefined} (Ian G.)
+   TODO: doc about those fct in doc/tutorial/extending_theano.txt
 
 
+ * m = mean(log(1 - sigm(x)))
+   x - scalar * theano.grad(m, x)
+   now got stabilization optimization applyied correctly correctly (Pascal L.)
 
 Bug fixes
  * Outputs of Scan nodes could contain corrupted values: some parts of the
@@ -41,6 +50,8 @@ Bug fixes
    (Yann Dauphin)
  * theano.sparse._dot(CSC matrix, dense) optimized version UsmmCSCDense didn't handled
    correctly not contiguous inputs/outputs. (Pascal L.)
+ * Fix a corner case CVM updates case. (Pascal L.)
+   This happen is the update to a shared variable is itself after optimization.
 
 
 Documentation
@@ -55,7 +66,7 @@ Documentation
    http://www.deeplearning.net/software/theano/tutorial/sparse.html
  * Installation documentation for CentOS6 (Frederic B.)
  * Installation documentation for Ubuntu (with GPU) (Frederic B., Matthias Zoehrer)
- * Doc type fix, Doc update, Better error messag: Olivier D., David W.F., Frederic B., James B., Matthew Rocklin.
+ * Doc type fix, Doc update, Better error messag: Olivier D., David W.F., Frederic B., James B., Matthew Rocklin, Ian G.
 
 
 Interface changes
@@ -82,6 +93,8 @@ Interface changes
    (Frederic B.)
  * Do not reorder the user flags passed to the compiler. They get set after other thags.(Frederic B.)
  * Make setuptools optional (Ilan Schnell+)/Remove Dependency.
+ * We warn when a user try to use an old GPU what we don't test with.
+   This could cause crash and will also be very slow. (Frederic B.)
 
 New memory output contract:
  * Now the output memory received can be preallocated by other stuff
@@ -117,8 +130,8 @@ Speed up
 Speed up GPU
  * Convolution on the GPU now check the generation of the card to make
    it faster in some cases (especially medium/big ouput image) (Frederic B.)
-   (We hardcoded 512 as the maximum number of thread per block. Newer card
-   support up to 1024 threads per block.
+   * We had hardcoded 512 as the maximum number of thread per block. Newer card
+     support up to 1024 threads per block.
  * Faster GpuAdvancedSubtensor1 (Frederic B.)
  * We now pass the GPU architecture to nvcc when compiling (Frederic B.)
 
@@ -173,16 +186,19 @@ New Features
  * Correctly support numpy.memmap everywhere (Pascal L.)
    We add partial support for them before. Just use the normal tensor operation on them and it should work.
    But take care to don't exhaust your computer memory! (we always generate normal ndarray)
+ * Add an optimization that stabilize log(softmax(x)). (Ian G.)
+ * Re-enable the Images2Neibs grad. It was not broken, the problem was how we tested it. (Frederic B.)
 
-
-New Op
+New Op/function
  * Added element-wise operation theano.tensor.{GammaLn,Psi} (John Salvatier, Nicolas Bouchard)
  * Added element-wise operation theano.tensor.{arcsin,arctan,arccosh,arcsinh,arctanh,exp2,arctan2} (Nicolas Bouchard)
  * Added element-wise operation theano.tensor.{gamma,conj,complex_from_polar,expm1,deg2rad,rad2deg,trunc,gamma} (Nicolas Bouchard)
  * Added theano.tensor.argsort that wraps numpy.argsort (Hani Almousli).
  * Added theano.tensor.diff that wrap numpy.diff (Nicolas B.)
- * Added theano.tensor.bincount that wrap numpy.bincount (Nicolas B. + PL)
+ * Added theano.tensor.bincount that wrap numpy.bincount (Nicolas B., Pascal L, Frederic B.)
  * Added theano.tensor.squeeze (Nicolas B.)
+   This remove broadcasted dimensions from the variable.
+   Theano-nesque version of numpy.squeeze.
  * Added theano.tensor.repeat that wrap numpy.repeat (Nicolas B. + PL)
  * Added theano.tensor.bartlett that wrap  numpy.bartlett (Eric L.)
  * Added theano.tensor.fill_diagonal that wrap numpy.fill_diagonal (Eric L., Frederic B.)
@@ -226,6 +242,7 @@ Sparse
  * New Op: sparse.Cast() (Yann D., Nicolas B.)
    * Add sparse_variable.astype() and theano.sparse.cast() and theano.sparse.{b,w,i,l,f,d,c,z}cast() as there tensor equivalent (NB)
  * Implement the CSMProperties grad method (Yann Dauphin)
+ * Move optimizations to theano/sparse/opt.py (Nicolas B.)
 
 New flags
  * `profile=True` flag now print a printing of the sum of all printed profile.(Frederic B.)
@@ -266,12 +283,13 @@ Internal changes
    This allow global optimizer to ensure it removed some nodes from the graph.
    This is a generic way to catch error that would otherwise duplicate
    computation.
+   * It was used for GEMM and Scan optimization (Frédéric B., Razvan P.)
  * Fix how exception are raised in GPU code (James B.)
  * Made code respect pep8: OD, Fred, Pascal L., Nicolas Bouchard, Eric Larsen
  * Move sparse optimization to there own file theano/sparse/opt.py
  * TensorType and CudaNdarrayType now have a value_zeros method that call CudaNdarray.zeros or numpy.zeros with the right dtype. (Pascal L., Olivier D.)
    This allow to have the same code work with both type.
-
+ * renamed FunctionGraph.extend function to FunctionGraph.attach_feature. (Ian G.)
 
 Crash Fix
  * Fix import conflict name (usaar33, Frederic B.)
@@ -314,6 +332,7 @@ Crash Fix
  * grad of argmin and argmax (Razvan P.)
  * Don't compute the Rop for shared variable with updates(mostly random).
    We don't use them and they caused crash. (Razvan P.)
+ * MaxArgmax.grad() when one of the gradient it receive is None. (Razvan P, reported by Mark Fenner)
 
 Tests
  * Use less memory (Olivier D.)(frix crash on 32-bits computers)
@@ -332,12 +351,12 @@ Others
 
 
 New stuff that will probably be reworked/removed before the release
-- theano.configdefaults.gxx_avail variable (Frederic B.)
-- new flag "time_seq_optimizer" (Frederic B.)
-- new flag "time_eq_optimizer" (Frederic B.)
-- Better PyCUDA sharing of the GPU context.(fix crash at exit) (Frederic B.)
-TODO: there is still a crash at exit!
+ * theano.configdefaults.gxx_avail variable (Frederic B.)
+ * new flag "time_seq_optimizer" (Frederic B.)
+ * new flag "time_eq_optimizer" (Frederic B.)
+ * Better PyCUDA sharing of the GPU context.(fix crash at exit) (Frederic B.)
+   TODO: there is still a crash at exit!
 
-- m = mean(log(1 - sigm(x)))
-x - scalar * theano.grad(m, x)
-now got stabilization optimization applyied correctly correctly (Pascal L.)
+
+Other thanks:
+ * blaxill reported an error introduced into the trunk.
