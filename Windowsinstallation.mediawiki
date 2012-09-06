@@ -167,4 +167,4 @@ And lastly, attempt to run a small theano based python script.  Verify that it w
 
 Here's the theano-users thread where I tried to hash out many of these problems.  The thread has a number of links to other materials I used in solving hurdles along the way:
 
-https://groups.google.com/forum/?fromgroups#!msg/theano-users/pAu1rgUryC4/PlIhBRWDCaoJ
+[https://groups.google.com/forum/?fromgroups#!msg/theano-users/pAu1rgUryC4/PlIhBRWDCaoJ]
