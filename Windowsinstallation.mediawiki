@@ -69,8 +69,8 @@ $ diff -u msvc9compiler.py msvc9compiler.py~
 3. Download this file, fire up a MingW or Cygwin prompt and extract it with tar xzf:
 * [http://pypi.python.org/packages/source/p/pycuda/pycuda-2012.1.tar.gz#md5=b67c4fce6c258834339073f2537fa84f]
 
-4. Open a Visual Studio 2010 command prompt [Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010)]
-* Cruise into the !PyCuda directory (i.e., where you extracted the tarball).
+4. Open a Visual Studio 2010 command prompt (Start -> All Programs -> Microsoft Visual Studio 2010 -> Visual Studio Tools -> Visual Studio Command Prompt (2010))
+* Cruise into the PyCuda directory (i.e., where you extracted the tarball).
 * Execute 'python configure.py'.
 * Edit the newly created ./siteconf.py to read:
 ```python
