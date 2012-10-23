@@ -130,8 +130,8 @@ Speed up
 Speed up GPU
  * Convolution on the GPU now check the generation of the card to make
    it faster in some cases (especially medium/big ouput image) (Frederic B.)
-   * We had hardcoded 512 as the maximum number of thread per block. Newer card
-     support up to 1024 threads per block.
+     * We had hardcoded 512 as the maximum number of thread per block. Newer card
+       support up to 1024 threads per block.
  * Faster GpuAdvancedSubtensor1 (Frederic B.)
  * We now pass the GPU architecture to nvcc when compiling (Frederic B.)
 
