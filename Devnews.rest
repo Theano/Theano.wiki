@@ -225,7 +225,7 @@ Sparse Sandbox Additions (not reviewed/documented/tested, but used by some peopl
  * opt: local_sampling_dot_csr, local_structured_add_s_v
 
 sparse Nicolas Bouchard:
-- fix crash in sparse.sandbox.sp2.Multinomial crash when n was a scalar.
+ * fix crash in sparse.sandbox.sp2.Multinomial crash when n was a scalar.
 
 Sparse Sandbox graduate (moved from theano.sparse.sandbox.sp)
  * sparse.remove0:. (Frederic B., Nicolas B.)
@@ -283,7 +283,7 @@ Internal changes
    This allow global optimizer to ensure it removed some nodes from the graph.
    This is a generic way to catch error that would otherwise duplicate
    computation.
-   * It was used for GEMM and Scan optimization (Frédéric B., Razvan P.)
+     * It was used for GEMM and Scan optimization (Frédéric B., Razvan P.)
  * Fix how exception are raised in GPU code (James B.)
  * Made code respect pep8: OD, Fred, Pascal L., Nicolas Bouchard, Eric Larsen
  * Move sparse optimization to there own file theano/sparse/opt.py
