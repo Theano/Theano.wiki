@@ -246,9 +246,9 @@ Sparse
 
 New flags
  * `profile=True` flag now print a printing of the sum of all printed profile.(Frederic B.)
-   * It work with the new default vm/cvm linker.
-   * Also print compile time, optimizer time and linker time.
-   * Also print a summary by op class.
+     * It work with the new default vm/cvm linker.
+     * Also print compile time, optimizer time and linker time.
+     * Also print a summary by op class.
  * new flag "profile_optimizer" (Frederic B.)
    when profile=True, will also print the time spent in each optimizer.
    Useful to find optimization bottleneck.
