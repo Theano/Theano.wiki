@@ -240,7 +240,7 @@ Sparse
  * New Op: sparse.{sqrt,sqr,log1p,floor,ceil,sgn,round_half_to_even,arctanh,tanh,arcsinh,sinh,arctan,arcsin,tan,sin} (Nicolas B.)
  * New Op: sparse.mul_s_v multiplication of sparse matrix by broadcasted vector (Yann D.)
  * New Op: sparse.Cast() (Yann D., Nicolas B.)
-   * Add sparse_variable.astype() and theano.sparse.cast() and theano.sparse.{b,w,i,l,f,d,c,z}cast() as there tensor equivalent (NB)
+     * Add sparse_variable.astype() and theano.sparse.cast() and theano.sparse.{b,w,i,l,f,d,c,z}cast() as there tensor equivalent (NB)
  * Implement the CSMProperties grad method (Yann Dauphin)
  * Move optimizations to theano/sparse/opt.py (Nicolas B.)
 
