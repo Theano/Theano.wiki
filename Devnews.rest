@@ -3,6 +3,3 @@ git log -p rel-0.5...
 git log -p rel-0.5... |grep Merge|less
 3ef4a040c6a58ab4246e8ada429cbca9ee4527c4 merge #857 August 16th
 d52fc2e53b329cb4d82f3fde3449127bba8b64f8 merge #889 August 27th
-
-
-OLD STUFF THAT IS MOVED TO THE NEWS.TXT. DO NOT CHANGE WHAT IS BELLOW:
