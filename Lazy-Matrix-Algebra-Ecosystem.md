@@ -63,3 +63,7 @@ Andreas (maintainer) would prefer to deprecate this in favor of PyOpenCL, I beli
 
 ### <a href=http://www.khronos.org/opencl/>OpenCL</a>
 * Standard API for programming heterogeneous systems by applying kernels to data buffers. ATI uses this as main GPGPU strategy. Nvidia also supports it. PyOpenCL wraps any implementation of this API.
+
+
+### <a href=http://code.google.com/p/copperhead/>Copperhead</a>
+* CUDA kernel generator from pretty normal-looking Python code.
