@@ -29,11 +29,11 @@ Provides:
 ### <a href=http://eigen.tuxfamily.org/index.php?title=Main_Page>Eigen</a>
 Eigen provides templated C++ linear algebra. Example?
 
-### <a href=http://cython.org>Cython></a>
+### <a href=http://cython.org>Cython</a>
 
-### <a href=http://mathema.tician.de/software/pycuda>PyCUDA></a>
+### <a href=http://mathema.tician.de/software/pycuda>PyCUDA</a>
 
-### <a href=http://mathema.tician.de/software/pyopencl>PyOpenCL></a>
+### <a href=http://mathema.tician.de/software/pyopencl>PyOpenCL</a>
 
 ### <a href=http://github.com/numba/numba>Numba</a>
 
