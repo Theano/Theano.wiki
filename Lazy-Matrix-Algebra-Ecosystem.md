@@ -59,7 +59,7 @@ Andreas (maintainer) would prefer to deprecate this in favor of PyOpenCL, I beli
 * Uses CUDA-like programming style to program new multicore Intel CPUs.
 
 ### <a href=http://www.makotemplates.org/>Mako</a>
-* Fast templating engine. Theano should use this (or similar) for generating code, but does not.
+* Fast templating engine. Theano should use this (or similar) for generating code, but does not. Another alternative is <a href=http://jinja.pocoo.org/>Jinja2</a>.
 
 ### <a href=http://www.khronos.org/opencl/>OpenCL</a>
 * Standard API for programming heterogeneous systems by applying kernels to data buffers. ATI uses this as main GPGPU strategy. Nvidia also supports it. PyOpenCL wraps any implementation of this API.
