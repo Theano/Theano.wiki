@@ -26,14 +26,22 @@ Provides:
 
 ### <a href=http://pchanial.github.com/pyoperators/>PyOperators</a>
 
+
 ### <a href=http://eigen.tuxfamily.org/index.php?title=Main_Page>Eigen</a>
-Eigen provides templated C++ linear algebra. Example?
+* provides templated C++ linear algebra.
+* How? Example?
 
 ### <a href=http://cython.org>Cython</a>
+* Compiler for marked-up Python to C.
+* Excels at C-like Python working on numpy arrays.
+* I don't think it can output standalone C.
 
 ### <a href=http://mathema.tician.de/software/pycuda>PyCUDA</a>
+* Wraps CUDA API (see below) and provides Python data structures for CUDA.
+Andreas (maintainer) would prefer to deprecate this in favor of PyOpenCL, I believe.
 
 ### <a href=http://mathema.tician.de/software/pyopencl>PyOpenCL</a>
+* Wraps OpenCL API (see below) and provides Python data structures for OpenCL.
 
 ### <a href=http://github.com/numba/numba>Numba</a>
 * Converts looping scalar python code into fast LLVM implementation.
@@ -49,3 +57,9 @@ Eigen provides templated C++ linear algebra. Example?
 
 ### <a href=http://ispc.github.com/>Intel SPMD Compiler</a>
 * Uses CUDA-like programming style to program new multicore Intel CPUs.
+
+### <a href=http://www.makotemplates.org/>Mako</a>
+* Fast templating engine. Theano should use this (or similar) for generating code, but does not.
+
+### <a href=http://www.khronos.org/opencl/>OpenCL</a>
+* Standard API for programming heterogeneous systems by applying kernels to data buffers. ATI uses this as main GPGPU strategy. Nvidia also supports it. PyOpenCL wraps any implementation of this API.
