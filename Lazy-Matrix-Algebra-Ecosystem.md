@@ -36,5 +36,16 @@ Eigen provides templated C++ linear algebra. Example?
 ### <a href=http://mathema.tician.de/software/pyopencl>PyOpenCL</a>
 
 ### <a href=http://github.com/numba/numba>Numba</a>
+* Converts looping scalar python code into fast LLVM implementation.
 
 ### <a href=https://github.com/jaberg/pyautodiff>PyAutoDiff</a>
+* Converts simple numpy-based Python into Theano.
+
+### <a href=https://developer.nvidia.com/cuda-downloads>CUDA</a>
+* Fast math primitives, FFTs and BLAS operations for NVidia GPUs.
+
+### <a href=http://developer.amd.com/tools/hc/appmathlibs/Pages/default.aspx>ATI/AMD libs</a>
+* Fast math primitives, FFTs and BLAS operations for ATI GPUs.
+
+### <a href=http://ispc.github.com/>Intel SPMD Compiler</a>
+* Uses CUDA-like programming style to program new multicore Intel CPUs.
