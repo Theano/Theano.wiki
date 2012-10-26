@@ -20,6 +20,13 @@ Provides:
 
 ### <a href=http://sympy.org/en/index.html>SymPy</a>
 
+Provides
+
+* High level interface to matrix expressions
+* Logical inferences on matrix properties (symmetry, definiteness, ...)
+* Symbolic representation of BLAS and LAPACK computations and code generation (in progress)
+* Pretty/latex printing
+* Scalar simplification
 ### <a href=http://https://github.com/dagss/oomatrix>oomatrix</a>
 
 ### <a href=https://github.com/jaberg/TheanoLinear</a>
