@@ -27,6 +27,7 @@ Provides
 * Symbolic representation of BLAS and LAPACK computations and code generation (in progress)
 * Pretty/latex printing
 * Scalar simplification
+
 ### <a href=http://https://github.com/dagss/oomatrix>oomatrix</a>
 
 ### <a href=https://github.com/jaberg/TheanoLinear</a>
