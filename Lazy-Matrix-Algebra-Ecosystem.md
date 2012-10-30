@@ -75,3 +75,7 @@ Andreas (maintainer) would prefer to deprecate this in favor of PyOpenCL, I beli
 
 ### <a href=http://code.google.com/p/copperhead/>Copperhead</a>
 * CUDA kernel generator from pretty normal-looking Python code.
+
+### <a href=https://github.com/ContinuumIO/blaze>Blaze</a>
+* Unreleased lazy retargetable expression evaluation engine from Continuum Analytics.
+
