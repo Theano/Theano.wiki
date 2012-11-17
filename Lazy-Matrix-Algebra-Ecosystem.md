@@ -18,6 +18,8 @@ Provides:
 
 ### <a href=http://scipy.org/>SciPy</a>
 
+* Provides python access to a subset of BLAS and LAPACK.
+
 ### <a href=http://sympy.org/en/index.html>SymPy</a>
 
 Provides
