@@ -30,7 +30,7 @@ Provides
 * Pretty/latex printing
 * Scalar simplification
 
-### <a href=http://https://github.com/dagss/oomatrix>oomatrix</a>
+### <a href=https://github.com/dagss/oomatrix>oomatrix</a>
 
 ### <a href=https://github.com/jaberg/TheanoLinear</a>
 
