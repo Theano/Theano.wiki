@@ -19,6 +19,8 @@ I had to upgrade my gcc from gcc-4.5.x to gcc-4.7.x.  You might not need to do t
 # at the MingW prompt
 % mingw-get update
 % mingw-get upgrade gcc
+# this is also needed or you it will not find cc1plus.exe
+% mingw-get upgrade g++ 
 # we also need Fortran for building BLAS
 mingw-get install gcc-fortran
 ```
