@@ -302,7 +302,7 @@ class Polynomial(theano.Op):
         dp_dx = Polynomial(d=self.d+1)(c, x)
         return [None, dC_dp * dp_dx]
 ```
-### Loading/storing weight/bias values
+### Loading/storing parameter values (weight/bias)
 Sometimes it is needed to reload certain parameters of a THEANO model. In the case of neural classifiers, f.e., we want to reload our trained weight matrix and corresponding bias values of our model. In order to achieve this we have add (3) important functionalities to our code.
 
 ```python
