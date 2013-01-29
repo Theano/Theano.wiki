@@ -302,3 +302,149 @@ class Polynomial(theano.Op):
         dp_dx = Polynomial(d=self.d+1)(c, x)
         return [None, dC_dp * dp_dx]
 ```
+### Loading/storing weight/bias values
+Sometimes it is needed to reload certain parameters of a THEANO model. In the case of neural classifiers, f.e., we want to reload our trained weight matrix and corresponding bias values of our model. In order to achieve this we have add (3) important functionalities to our code.
+
+```python
+   (1) the parameters of your model have to be fetched (get_params())
+   (2) the parameters have to be pickled to file (save_params())
+   (3) the parameters have to be loaded again (load_params())
+```
+An executable example code with class constructors is shown below:
+
+```python
+import theano
+
+import numpy
+import cPickle
+
+# ------------------------------------------------------------------------------
+"""
+    models a single RNN (only part of code)
+"""
+class RNN(object):
+
+    def __init__(self, name='RNN', n_in=100, n_hidden=100, output_taps=[-1], params=None):
+
+        # ------------------------------------------------------------------------------
+        # set up parameters for RNN (THEANO shared variables)
+        if(params != None):
+            W_in = theano.shared(params[str(name) + '_W_in'], name=str(name) + \
+                      '_W_in', borrow=True)
+            b_in = theano.shared(params[str(name) + '_b_in'], name=str(name) + \
+                                          '_b_in', borrow=True)
+            W = [theano.shared(params[str(name) + '_W_r' + str(u)], name=str(name) + \
+                               '_W_r' + str(u), borrow=True) for u in output_taps]
+            print '    restoring RNN weights/bias'
+        else:
+            weights_in, bias_in = self.__init_wb((n_in, n_hidden))
+            # input to hidden layer weights
+            W_in = theano.shared(weights_in, name=str(name) + '_W_in', borrow=True)
+            # input bias
+            b_in = theano.shared(bias_in, name=str(name) + '_b_in', borrow=True)
+            # recurrent weights
+            W = []
+            for u in output_taps:
+                # create recurrent weights and bias
+                weights_r, _ = weights_in, bias_in = self.__init_wb((n_hidden, n_hidden))
+                # recurrent weights as real values
+                W.append(theano.shared(weights_r, name=str(name) + '_W_r' + str(u), borrow=True))
+            print '    creating RNN weights/bias'
+
+        # ------------------------------------------------------------------------------
+        # store to params
+        self.params = []
+        self.params.extend([W_in, b_in])
+        self.params.extend(W)
+
+        # ------------------------------------------------------------------------------
+        # add your scan activation function + h_init here ...
+        # ...
+
+    # ------------------------------------------------------------------------------
+    def __init_wb(self, size, mu=0, sigma=0.1):
+
+            weights = numpy.random.normal(mu, sigma, (size))
+            bias = numpy.zeros((size[1],))
+            return weights, bias
+
+    # ------------------------------------------------------------------------------
+    # add additional functions here
+    # ...
+
+# ------------------------------------------------------------------------------
+"""
+    models a stacked RNN (only part of code)
+"""
+class H_RNN(object):
+
+    def __init__(self, params=None):
+
+        print '... creating model'
+        # add one RNN layer (for testing)
+        self.RNN = RNN(params=params)
+
+        # add params for this layer (for testing)
+        self.params = []
+        self.params.extend(self.RNN.params)
+
+        # do whatever you want here
+        # ...
+
+    # --------------------------------------------------------------------------
+    def get_params(self):
+
+        # export params
+        params = {}
+        for param in self.params:
+            params[param.name] = param.get_value()
+        return params
+
+    # ------------------------------------------------------------------------------
+    # add additional functions here
+    # ...
+
+# ------------------------------------------------------------------------------
+class Engine(object):
+
+    # --------------------------------------------------------------------------
+    def __init__(self):
+
+        # path to store parameters
+        path = './params.dat'
+        # build your model
+        model = H_RNN()
+        # store parameters of model
+        print '... saving model parameters'
+        self.save_params(model.get_params(), path)
+
+        # do whatever you want here
+        # ...
+
+        # reload parameters
+        print '... reloading model parameters'
+        params = self.load_params(path)
+        # create a new model
+        reloaded_model = H_RNN(params)
+
+        # do whatever you want
+        # ...
+
+    # --------------------------------------------------------------------------
+    def load_params(self, path):
+        f = file(path, 'r')
+        obj = cPickle.load(f)
+        f.close()
+        return obj
+
+    # --------------------------------------------------------------------------
+    def save_params(self, obj, path):
+        f = file(path, 'wb')
+        cPickle.dump(obj, f, protocol=cPickle.HIGHEST_PROTOCOL)
+        f.close()
+
+# ------------------------------------------------------------------------------
+if __name__ == '__main__':
+
+    engine = Engine()
+```
