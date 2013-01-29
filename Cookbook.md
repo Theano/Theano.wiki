@@ -319,7 +319,7 @@ import cPickle
 
 # ------------------------------------------------------------------------------
 """
-    models a pseudo model
+    defines a pseudo model
 """
 class Model(object):
 
