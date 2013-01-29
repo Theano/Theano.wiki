@@ -314,52 +314,35 @@ An executable example code with class constructors is shown below:
 
 ```python
 import theano
-
 import numpy
 import cPickle
 
 # ------------------------------------------------------------------------------
 """
-    models a single RNN (only part of code)
+    models a pseudo model
 """
-class RNN(object):
+class Model(object):
 
-    def __init__(self, name='RNN', n_in=100, n_hidden=100, output_taps=[-1], params=None):
+    def __init__(self, name='Model', n_in=100, n_hidden=100, params=None):
 
-        # ------------------------------------------------------------------------------
-        # set up parameters for RNN (THEANO shared variables)
+        # set up parameters
         if(params != None):
             W_in = theano.shared(params[str(name) + '_W_in'], name=str(name) + \
                       '_W_in', borrow=True)
             b_in = theano.shared(params[str(name) + '_b_in'], name=str(name) + \
                                           '_b_in', borrow=True)
-            W = [theano.shared(params[str(name) + '_W_r' + str(u)], name=str(name) + \
-                               '_W_r' + str(u), borrow=True) for u in output_taps]
-            print '    restoring RNN weights/bias'
+            print '... restoring model weights/bias'
         else:
             weights_in, bias_in = self.__init_wb((n_in, n_hidden))
             # input to hidden layer weights
             W_in = theano.shared(weights_in, name=str(name) + '_W_in', borrow=True)
             # input bias
             b_in = theano.shared(bias_in, name=str(name) + '_b_in', borrow=True)
-            # recurrent weights
-            W = []
-            for u in output_taps:
-                # create recurrent weights and bias
-                weights_r, _ = weights_in, bias_in = self.__init_wb((n_hidden, n_hidden))
-                # recurrent weights as real values
-                W.append(theano.shared(weights_r, name=str(name) + '_W_r' + str(u), borrow=True))
-            print '    creating RNN weights/bias'
+            print '... creating model weights/bias'
 
-        # ------------------------------------------------------------------------------
         # store to params
         self.params = []
         self.params.extend([W_in, b_in])
-        self.params.extend(W)
-
-        # ------------------------------------------------------------------------------
-        # add your scan activation function + h_init here ...
-        # ...
 
     # ------------------------------------------------------------------------------
     def __init_wb(self, size, mu=0, sigma=0.1):
@@ -368,33 +351,9 @@ class RNN(object):
             bias = numpy.zeros((size[1],))
             return weights, bias
 
-    # ------------------------------------------------------------------------------
-    # add additional functions here
-    # ...
-
-# ------------------------------------------------------------------------------
-"""
-    models a stacked RNN (only part of code)
-"""
-class H_RNN(object):
-
-    def __init__(self, params=None):
-
-        print '... creating model'
-        # add one RNN layer (for testing)
-        self.RNN = RNN(params=params)
-
-        # add params for this layer (for testing)
-        self.params = []
-        self.params.extend(self.RNN.params)
-
-        # do whatever you want here
-        # ...
-
     # --------------------------------------------------------------------------
     def get_params(self):
 
-        # export params
         params = {}
         for param in self.params:
             params[param.name] = param.get_value()
@@ -402,7 +361,6 @@ class H_RNN(object):
 
     # ------------------------------------------------------------------------------
     # add additional functions here
-    # ...
 
 # ------------------------------------------------------------------------------
 class Engine(object):
@@ -413,22 +371,13 @@ class Engine(object):
         # path to store parameters
         path = './params.dat'
         # build your model
-        model = H_RNN()
+        model = Model()
         # store parameters of model
-        print '... saving model parameters'
         self.save_params(model.get_params(), path)
-
-        # do whatever you want here
-        # ...
-
         # reload parameters
-        print '... reloading model parameters'
         params = self.load_params(path)
         # create a new model
-        reloaded_model = H_RNN(params)
-
-        # do whatever you want
-        # ...
+        reloaded_model = Model(params=params)
 
     # --------------------------------------------------------------------------
     def load_params(self, path):
