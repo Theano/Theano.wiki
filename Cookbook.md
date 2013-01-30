@@ -310,7 +310,7 @@ Sometimes it is needed to reload certain parameters of a THEANO model. In the ca
    (2) the parameters have to be pickled to file (save_params())
    (3) the parameters have to be loaded again (load_params())
 ```
-An executable example code with class constructors is shown below:
+An executable example code with class constructors is shown below. The 'pickle()' function call can be replaced with 'numpy.save()' as well. This might work faster & consumes less memory.
 
 ```python
 import theano
