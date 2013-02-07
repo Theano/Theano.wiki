@@ -85,13 +85,20 @@ git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' ' | replace "#" "* 
 * https://github.com/Theano/Theano/pull/1099
 * https://github.com/Theano/Theano/pull/1095
 * https://github.com/Theano/Theano/pull/1088
-* https://github.com/Theano/Theano/pull/1097
+TODO: duplicate with theano.sandbox.linalg.ops.*
+tensor_var.{diagonal,conjugate}
+theano.tensor.{diag,diagonal}
 * https://github.com/Theano/Theano/pull/1012
-* https://github.com/Theano/Theano/pull/1094
+CudaNdarray_prep_output(CudaNdarray ** arr, int nd, const int * dims) (Ian G)
 * https://github.com/Theano/Theano/pull/1093
-* https://github.com/Theano/Theano/pull/1090
+fgraph.name == fn.name (Ian G)
 * https://github.com/Theano/Theano/pull/1089
-* https://github.com/Theano/Theano/pull/1086
+cross-entropy opt work when specify_shape is used (PL)
+* https://github.com/Theano/Theano/pull/1086 1090
+c_code for SpecifyShape op(Fred)
 * https://github.com/Theano/Theano/pull/1081
+debugmode print more info when there is an error (Fred)
 * https://github.com/Theano/Theano/pull/1087
-* https://github.com/Theano/Theano/pull/1085
+crash fix about dimshuffle (abalkin)
+
+doc David, abalkin
