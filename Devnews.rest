@@ -92,4 +92,4 @@ git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' '
 #1086
 #1081
 #1087
-#1085
+gh-1085
