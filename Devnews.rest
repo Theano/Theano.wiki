@@ -68,23 +68,26 @@ git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' ' | replace "#" "* 
 * https://github.com/Theano/Theano/pull/1125
 * https://github.com/Theano/Theano/pull/1124
 * https://github.com/Theano/Theano/pull/1123
-* https://github.com/Theano/Theano/pull/1118
-* https://github.com/Theano/Theano/pull/1119
-* https://github.com/Theano/Theano/pull/1121
 * https://github.com/Theano/Theano/pull/1107
-* https://github.com/Theano/Theano/pull/1113
+more determinism with including a new class OrderedSet Ian, Olivier D.
 * https://github.com/Theano/Theano/pull/1112
-* https://github.com/Theano/Theano/pull/1109
-* https://github.com/Theano/Theano/pull/1111
-* https://github.com/Theano/Theano/pull/1108
+fix eigh grad that didn't always returned the right dtype. Fred
 * https://github.com/Theano/Theano/pull/1104
-* https://github.com/Theano/Theano/pull/1102
-* https://github.com/Theano/Theano/pull/1103
-* https://github.com/Theano/Theano/pull/1100
-* https://github.com/Theano/Theano/pull/1101
-* https://github.com/Theano/Theano/pull/1099
-* https://github.com/Theano/Theano/pull/1095
-* https://github.com/Theano/Theano/pull/1088
+crash fix at compilation Olivier D.
+* https://github.com/Theano/Theano/pull/1099 Fred
+fix wrong dtype in sandbox.linalg.ExtractDiag with shape of 0. reported by abalkin
+
+* https://github.com/Theano/Theano/pull/1095 Ian, Olivier D.
+Fixes three non-determinism problems:
+1) forbids using dict as the updates argument to theano.compile.function, since this makes the returned function non-deterministic
+2) fixes an issue where grad is non-deterministic
+3) the Updates class was not appropriate for representing updates because it is non-deterministic; replaced it with the OrderedUpdates class. This requires changing scan to use the new class.
+
+Also adds some features I found useful for debugging these issues.
+
+Trying to use the Updates class will result in you getting an OrderedUpdates and a warning. Trying to use theano.function(updates=dict) will issue a warning.
+
+* https://github.com/Theano/Theano/pull/1088 1119 abalkin, Fred
 TODO: duplicate with theano.sandbox.linalg.ops.*
 tensor_var.{diagonal,conjugate}
 theano.tensor.{diag,diagonal}
