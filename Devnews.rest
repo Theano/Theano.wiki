@@ -54,24 +54,21 @@ git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' ' | replace "#" "* 
 * https://github.com/Theano/Theano/pull/1136
 * https://github.com/Theano/Theano/pull/1139
 
-* https://github.com/Theano/Theano/pull/1135
-* https://github.com/Theano/Theano/pull/1134
-* https://github.com/Theano/Theano/pull/1132
 * https://github.com/Theano/Theano/pull/1130
+Fix copy or random state between graph Guillaume D.
 * https://github.com/Theano/Theano/pull/1127
+make tensor.take to support NumPy syntax (abalkin) 
 * https://github.com/Theano/Theano/pull/1120
-* https://github.com/Theano/Theano/pull/1129
-* https://github.com/Theano/Theano/pull/1128
-* https://github.com/Theano/Theano/pull/1117
+make the ScanSaveMem applied more frequently. Razvan, reported Abalkin
+There was a skipped warning printed.
 * https://github.com/Theano/Theano/pull/1116
-* https://github.com/Theano/Theano/pull/1126
+make CrossentropySoftmax1HotWithBiasDx and CrossentropySoftmaxArgmax1HotWithBias support uint* dtype
 * https://github.com/Theano/Theano/pull/1125
-* https://github.com/Theano/Theano/pull/1124
-* https://github.com/Theano/Theano/pull/1123
+Fix problem with the broadcast dimensions of the Repeat op. Abalkin
 * https://github.com/Theano/Theano/pull/1107
-more determinism with including a new class OrderedSet Ian, Olivier D.
+more determinism with including a new class OrderedSet Ian, Olivier D., Pascal L.
 * https://github.com/Theano/Theano/pull/1112
-fix eigh grad that didn't always returned the right dtype. Fred
+fix eigh grad that didn't always returned the right dtype. Fred, Olivier D.
 * https://github.com/Theano/Theano/pull/1104
 crash fix at compilation Olivier D.
 * https://github.com/Theano/Theano/pull/1099 Fred
