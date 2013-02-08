@@ -6,8 +6,8 @@ git log -p rel-0.5... |grep Merge|less
 PR merged since 0.6rc2:
 git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' ' | replace "#" "* https://github.com/Theano/Theano/pull/"
 
-#1209
-Correctly support array with more then 2*10e32 element in AdvancedSubtensor1. Abalkin.
+* 1209
+ Correctly support array with more then 2*10e32 element in AdvancedSubtensor1. Abalkin.
 * https://github.com/Theano/Theano/pull/1198
  GpuContiguous now check the preallocated outputs strides before using it PL
 * https://github.com/Theano/Theano/pull/1197
