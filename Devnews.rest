@@ -8,11 +8,6 @@ PR merged since 0.6rc2:
 
 * https://github.com/Theano/Theano/pull/1211
   typo
-* https://github.com/Theano/Theano/pull/1202
-  CGemv, now call {s,d}dot for dot(vector, vector) (Eric Hunsberger)
-  OpenBLAS wasn't doing this op, but MKL does. Speed opt.
-* https://github.com/Theano/Theano/pull/1199
-  theano.misc.strutil.renderString -> render_string Ian
 * https://github.com/Theano/Theano/pull/1207
   infer shape now force a scalar constant via get_scalar_constant_value() for shape of broadcastable dimensions. This simplify the shape graph for some some cases where we weren't able to know at compile time via the infer_shape mechanism that some shape where 1. This fix a crash. Fred
 * 1209
@@ -39,8 +34,6 @@ PR merged since 0.6rc2:
  speed up sparse.AddSD 
  new op sparse.ConstructSparseFromList
  advanced_subtensor1( TODO, how to specify the sparse_grad?
-* https://github.com/Theano/Theano/pull/1180
- more detection of infinit loop with global opt Pascal L.
 * https://github.com/Theano/Theano/pull/986
  new feature:
 
@@ -63,31 +56,24 @@ PR merged since 0.6rc2:
  fix compilation crash with llvm on mac Abalkin.
 * https://github.com/Theano/Theano/pull/1161 1186
  get_constant_value -> get_scalar_constant_value and raise an tensor.basic.NotScalarConstantError. error to be more specific. Ian G.
-* https://github.com/Theano/Theano/pull/1143
- make GpuSum work with bigger shape when summing on the first dim on 3d tensor. Fred, reported Chris Currivan
+
 * https://github.com/Theano/Theano/pull/1157
  fix crash due to a race condition when importing theano (Ian G.
 * https://github.com/Theano/Theano/pull/1156
  windows fix Fred
 * https://github.com/Theano/Theano/pull/1160
  theano function now always have a field name, default to None. Fred
-* https://github.com/Theano/Theano/pull/1152
- Better profiling of test time with theano-nose --time-profile
 * https://github.com/Theano/Theano/pull/1054
  more scan opt Razvan P. TODO: what it is?
-* https://github.com/Theano/Theano/pull/1139
- add tensor_var.sort() Jeremiah Lowin
 * https://github.com/Theano/Theano/pull/1130
  Fix copy or random state between graph Guillaume D.
-* https://github.com/Theano/Theano/pull/1127
- make tensor.take to support NumPy syntax (abalkin) 
 * https://github.com/Theano/Theano/pull/1116
  make CrossentropySoftmax1HotWithBiasDx and CrossentropySoftmaxArgmax1HotWithBias support uint* dtype
 * https://github.com/Theano/Theano/pull/1125
  Fix problem with the broadcast dimensions of the Repeat op. Abalkin
+
 * https://github.com/Theano/Theano/pull/1112
  fix eigh grad that didn't always returned the right dtype. Fred, Olivier D.
-
 * https://github.com/Theano/Theano/pull/1099 Fred
  fix wrong dtype in sandbox.linalg.ExtractDiag with shape of 0. reported by abalkin
 
@@ -114,17 +100,30 @@ Trying to use the Updates class will result in you getting an OrderedUpdates and
 New Features:
 * More Theano determinism with including a new class OrderedSet (Ian G., Olivier D., Pascal L.)
 
+Interface Deprecation (a warning is printed):
+  theano.misc.strutil.renderString -> render_string (Ian G.)
+
 Interface Change:
 * Raise an error when theano.shared called with a theano variable (Frederic B.)
 
+New Interface (reuse existing functionality):
+* tensor_var.sort() as a shortcut for theano.tensor.sort (Jeremiah Lowin)
+   We where already doing this for argsort
+* Add theano.tensor.take() and a_tensor_var.take() to support NumPy syntax (abalkin) 
+
 New debug feature:
-* debugmode print more info when there is an error (Frederic B.n)
+* debugmode print more info when there is an error (Frederic B.)
+* Better profiling of test time with `theano-nose --time-profile` (Frederic B.)
+* Detection of infinite loop with global optimizer (Pascal L.)
 
 Speed-ups:
 * c_code for SpecifyShape op (Frederic B.)
 * cross-entropy optimization now work when specify_shape is used (Pascal L.)
 * make the Scan optimization ScanSaveMem applied more frequently. (Razvan P, reported Abalkin)
- There was a skipped optimization warning printed.
+  A skipped optimization warning was printed.
+* dot(vector, vector) now faster with some BLAS implementation. (Eric Hunsberger)
+  OpenBLAS and other didn't called {s,d}dot internally when we called {s,g}gemv.
+  MKL was doing this.
 
 Interface Addition:
 * CudaNdarray_prep_output(CudaNdarray ** arr, int nd, const int * dims) (Ian G)
@@ -136,5 +135,6 @@ Crash Fixes:
   Resulted in a crash with EPD on Windows.
 * Fix for new BLAS interface in SciPy (Olivier D.)
   Fix crash with some development version of SciPy.
+* GpuSum work with bigger shape when summing on the first dim on 3d tensor. (Frederic B., reported Chris Currivan)
 
 doc David, abalkin, Amir Elaguizy, Olivier D., Fred
