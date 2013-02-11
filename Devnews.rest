@@ -12,14 +12,7 @@ PR merged since 0.6rc2:
   infer shape now force a scalar constant via get_scalar_constant_value() for shape of broadcastable dimensions. This simplify the shape graph for some some cases where we weren't able to know at compile time via the infer_shape mechanism that some shape where 1. This fix a crash. Fred
 * 1209
  Correctly support array with more then 2*10e32 element in AdvancedSubtensor1. Abalkin.
-* https://github.com/Theano/Theano/pull/1198
- GpuContiguous now check the preallocated outputs strides before using it PL
-* https://github.com/Theano/Theano/pull/1197
- Take the compiledir lock only for op that generate c_code. Fred
-* https://github.com/Theano/Theano/pull/1187
- DebugMode.check_preallocated_output now also work on Theano function output Pascal L.
-* https://github.com/Theano/Theano/pull/1196
- GpuContiguous.grad Ian
+
 * https://github.com/Theano/Theano/pull/1194
  Fix path problem in some cases with theano-nose --batch (Abalkin) 
 * https://github.com/Theano/Theano/pull/1189
@@ -59,19 +52,10 @@ PR merged since 0.6rc2:
 
 * https://github.com/Theano/Theano/pull/1157
  fix crash due to a race condition when importing theano (Ian G.
-* https://github.com/Theano/Theano/pull/1156
- windows fix Fred
 * https://github.com/Theano/Theano/pull/1160
  theano function now always have a field name, default to None. Fred
-* https://github.com/Theano/Theano/pull/1054
- more scan opt Razvan P. TODO: what it is?
-* https://github.com/Theano/Theano/pull/1130
- Fix copy or random state between graph Guillaume D.
-* https://github.com/Theano/Theano/pull/1116
- make CrossentropySoftmax1HotWithBiasDx and CrossentropySoftmaxArgmax1HotWithBias support uint* dtype
 * https://github.com/Theano/Theano/pull/1125
  Fix problem with the broadcast dimensions of the Repeat op. Abalkin
-
 * https://github.com/Theano/Theano/pull/1112
  fix eigh grad that didn't always returned the right dtype. Fred, Olivier D.
 * https://github.com/Theano/Theano/pull/1099 Fred
@@ -96,9 +80,15 @@ Trying to use the Updates class will result in you getting an OrderedUpdates and
  fgraph.name == fn.name (Ian G)
 
 
+Bug fix:
+* https://github.com/Theano/Theano/pull/1130 TODO add url to example.
+ Fix copy or random state between graph Guillaume D.
 
 New Features:
 * More Theano determinism with including a new class OrderedSet (Ian G., Olivier D., Pascal L.)
+* Implemented GpuContiguous.grad (Ian G.)
+
+
 
 Interface Deprecation (a warning is printed):
   theano.misc.strutil.renderString -> render_string (Ian G.)
@@ -115,6 +105,7 @@ New debug feature:
 * debugmode print more info when there is an error (Frederic B.)
 * Better profiling of test time with `theano-nose --time-profile` (Frederic B.)
 * Detection of infinite loop with global optimizer (Pascal L.)
+* DebugMode.check_preallocated_output now also work on Theano function output (Pascal L.)
 
 Speed-ups:
 * c_code for SpecifyShape op (Frederic B.)
@@ -124,6 +115,8 @@ Speed-ups:
 * dot(vector, vector) now faster with some BLAS implementation. (Eric Hunsberger)
   OpenBLAS and other didn't called {s,d}dot internally when we called {s,g}gemv.
   MKL was doing this.
+* Compilation speed up: Take the compiledir lock only for op that generate c_code. (Frederic B)
+* More scan optimization (Razvan P.) TODO: more detail.
 
 Interface Addition:
 * CudaNdarray_prep_output(CudaNdarray ** arr, int nd, const int * dims) (Ian G)
@@ -136,5 +129,10 @@ Crash Fixes:
 * Fix for new BLAS interface in SciPy (Olivier D.)
   Fix crash with some development version of SciPy.
 * GpuSum work with bigger shape when summing on the first dim on 3d tensor. (Frederic B., reported Chris Currivan)
+* Windows compilation crash fix (Frederic B.)
+* Make CrossentropySoftmax1HotWithBiasDx and CrossentropySoftmaxArgmax1HotWithBias support uint* dtype. (Frederic B., reported by Mark Fenner)
+
+Theoretical bugfix (bug that won't happen with current Theano code, but if you messed with the internal, could have affected you):
+* GpuContiguous now check the preallocated outputs strides before using it. (Pascal L.)
 
 doc David, abalkin, Amir Elaguizy, Olivier D., Fred
