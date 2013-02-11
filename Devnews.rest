@@ -73,33 +73,21 @@ PR merged since 0.6rc2:
  theano function now always have a field name, default to None. Fred
 * https://github.com/Theano/Theano/pull/1152
  Better profiling of test time with theano-nose --time-profile
-* https://github.com/Theano/Theano/pull/1150
- Fix for new blas interface in scipy Olivier D.
-* https://github.com/Theano/Theano/pull/1142
- Raise an error when theano.shared called with a theano variable
 * https://github.com/Theano/Theano/pull/1054
  more scan opt Razvan P. TODO: what it is?
-* https://github.com/Theano/Theano/pull/1140
- Fix openmp detection Pascal L.
 * https://github.com/Theano/Theano/pull/1139
  add tensor_var.sort() Jeremiah Lowin
 * https://github.com/Theano/Theano/pull/1130
  Fix copy or random state between graph Guillaume D.
 * https://github.com/Theano/Theano/pull/1127
  make tensor.take to support NumPy syntax (abalkin) 
-* https://github.com/Theano/Theano/pull/1120
- make the ScanSaveMem applied more frequently. Razvan, reported Abalkin
- There was a skipped warning printed.
 * https://github.com/Theano/Theano/pull/1116
  make CrossentropySoftmax1HotWithBiasDx and CrossentropySoftmaxArgmax1HotWithBias support uint* dtype
 * https://github.com/Theano/Theano/pull/1125
  Fix problem with the broadcast dimensions of the Repeat op. Abalkin
-* https://github.com/Theano/Theano/pull/1107
- more determinism with including a new class OrderedSet Ian, Olivier D., Pascal L.
 * https://github.com/Theano/Theano/pull/1112
  fix eigh grad that didn't always returned the right dtype. Fred, Olivier D.
-* https://github.com/Theano/Theano/pull/1104
- crash fix at compilation Olivier D.
+
 * https://github.com/Theano/Theano/pull/1099 Fred
  fix wrong dtype in sandbox.linalg.ExtractDiag with shape of 0. reported by abalkin
 
@@ -117,17 +105,36 @@ Trying to use the Updates class will result in you getting an OrderedUpdates and
  TODO: duplicate with theano.sandbox.linalg.ops.*
  tensor_var.{diagonal,conjugate}
  theano.tensor.{diag,diagonal}
-* https://github.com/Theano/Theano/pull/1012
- CudaNdarray_prep_output(CudaNdarray ** arr, int nd, const int * dims) (Ian G)
+
 * https://github.com/Theano/Theano/pull/1093
  fgraph.name == fn.name (Ian G)
-* https://github.com/Theano/Theano/pull/1089
- cross-entropy opt work when specify_shape is used (PL)
-* https://github.com/Theano/Theano/pull/1086 1090
- c_code for SpecifyShape op(Fred)
-* https://github.com/Theano/Theano/pull/1081
- debugmode print more info when there is an error (Fred)
-* https://github.com/Theano/Theano/pull/1087
- crash fix about dimshuffle (abalkin)
 
-doc David, abalkin, Amir Elaguizy, Olivier D.
+
+
+New Features:
+* More Theano determinism with including a new class OrderedSet (Ian G., Olivier D., Pascal L.)
+
+Interface Change:
+* Raise an error when theano.shared called with a theano variable (Frederic B.)
+
+New debug feature:
+* debugmode print more info when there is an error (Frederic B.n)
+
+Speed-ups:
+* c_code for SpecifyShape op (Frederic B.)
+* cross-entropy optimization now work when specify_shape is used (Pascal L.)
+* make the Scan optimization ScanSaveMem applied more frequently. (Razvan P, reported Abalkin)
+ There was a skipped optimization warning printed.
+
+Interface Addition:
+* CudaNdarray_prep_output(CudaNdarray ** arr, int nd, const int * dims) (Ian G)
+
+Crash Fixes:
+* About dimshuffle (abalkin)
+* At compilation (Olivier D.)
+* Fix openmp detection (Pascal L.)
+  Resulted in a crash with EPD on Windows.
+* Fix for new BLAS interface in SciPy (Olivier D.)
+  Fix crash with some development version of SciPy.
+
+doc David, abalkin, Amir Elaguizy, Olivier D., Fred
