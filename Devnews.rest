@@ -6,8 +6,8 @@ git log -p rel-0.5... |grep Merge|less
 PR merged since 0.6rc2:
     git log -p rel-0.6rc2... |grep Merge|grep '#' |cut -f 8 -d ' ' | replace "#" "* https://github.com/Theano/Theano/pull/"
 
-* https://github.com/Theano/Theano/pull/1211
-  typo
+*1219
+doc
 * https://github.com/Theano/Theano/pull/1207
   infer shape now force a scalar constant via get_scalar_constant_value() for shape of broadcastable dimensions. This simplify the shape graph for some some cases where we weren't able to know at compile time via the infer_shape mechanism that some shape where 1. This fix a crash. Fred
 * 1209
