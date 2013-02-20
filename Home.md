@@ -6,3 +6,4 @@ Items of interest:
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
 * [Windows Installation] (wiki/WindowsInstallation)
 * [Development News](wiki/DevNews)
+* [Google Summer of Code 2013 projects idea](wiki/GSoC2013)
