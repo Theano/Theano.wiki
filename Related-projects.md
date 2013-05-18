@@ -6,11 +6,10 @@ Please feel free to add to this list!
 
 ### Libraries built on Theano
 
-* [pylearn](https://github.com/lisa-lab/pylearn): A machine learning library.
+* [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
 * [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
 * [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
 * [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
-* [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge witch also try to statically schedule the operation onto heterogeneous hardware.
@@ -20,6 +19,9 @@ Please feel free to add to this list!
 * [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): A GPU-friendly 3D convolution implementation based on Conv2D.
 * [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
 
+### Deprecated software 
+
+* [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 
 ### Github Search
 
