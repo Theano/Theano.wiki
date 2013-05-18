@@ -7,12 +7,12 @@ Please feel free to add to this list!
 ### Libraries built on Theano
 
 * [pylearn](https://github.com/lisa-lab/pylearn): A machine learning library.
+* [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
 * [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
 * [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
-* [PyAutoDiff](https://github.com/jaberg/pyautodiff): Automatic differentiation for NumPy code.
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge witch also try to statically schedule the operation onto heterogeneous hardware.
 
 ### Toolkits / ops
