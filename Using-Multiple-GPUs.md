@@ -21,10 +21,10 @@ Here is a generic .theanorc file, similar to the file I use:
   root = /path/to/cuda/
 ```
 
-At a high level, the procedure looks like
-1. Set up your arguments.
-2. Launch each of your sub-processes.
-3. In the child process, import `theano.sandbox.cuda` and bind theano in the child process to a specific GPU.  
+At a high level, the procedure looks like:
+  1. Set up your arguments.
+  2. Launch each of your sub-processes.
+  3. In the child process, import `theano.sandbox.cuda` and bind theano in the child process to a specific GPU.  
 
 In the example below, **f** is the function containing the work which will be carried out by the child process, **shared_args** provides shared arguments from the parent, and **private_args** holds the name of the gpu device to use for this child.
 ```python
