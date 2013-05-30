@@ -7,3 +7,4 @@ Items of interest:
 * [Windows Installation] (wiki/WindowsInstallation)
 * [Development News](wiki/DevNews)
 * [Google Summer of Code 2013 projects idea](wiki/GSoC2013)
+* [Using Multiple GPUs](https://github.com/Theano/Theano/wiki/Using-Multiple-GPUs)
