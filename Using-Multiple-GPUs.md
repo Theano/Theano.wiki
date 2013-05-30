@@ -1,4 +1,4 @@
-This page describes how to use Python's multiprocessing module to drive multiple GPUs, by spawning one  child process per GPU from a common parent.  The example provided uses two GPUs to compute a logistic regression model, and demonstrates how to pack up and communicate both common and private arguments from the parent to the children.
+This page describes how to use Python's multiprocessing module to drive multiple GPUs, by spawning one  child process per GPU from a common parent.  The example provided uses two GPUs to compute [logistic regression](http://deeplearning.net/software/theano/tutorial/examples.html#a-real-example-logistic-regression) models, and demonstrates how to pack up and communicate both common and private arguments from the parent to the children.
 
 The key is to initialize theano specifying the CPU as the target device, and to later override the assigned device to a specified GPU.  According to a [discussion](https://groups.google.com/forum/?fromgroups#!topic/theano-users/YZ0Kt1KHaCY) on theano-users, this re-binding of devices can occur only once per process.  So this example would (probably) not work with threads, nor could it be used to do GPU switching.  
 
@@ -21,12 +21,12 @@ Here is a generic .theanorc file, similar to the file I use:
   root = /path/to/cuda/
 ```
 
-At a high level, the procedure looks like: 
-1. set up your arguments.
-2. launch each of your sub-processes.
-3. immediately import theano.sandbox.cuda and bind this process to a specific GPU.  
+At a high level, the procedure looks like
+1. Set up your arguments.
+2. Launch each of your sub-processes.
+3. In the child process, import `theano.sandbox.cuda` and bind theano in the child process to a specific GPU.  
 
-In the example below, *f* is the function which will be carried out by the working sub-process, and the dictionary *private_args* which was constructed in the parent process holds the name of the gpu device to use.
+In the example below, **f** is the function containing the work which will be carried out by the child process, **shared_args** provides shared arguments from the parent, and **private_args** holds the name of the gpu device to use for this child.
 ```python
 def f(shared_args,private_args): 
     # At this point, no theano import statements have been processed, and so the device is unbound
@@ -41,9 +41,10 @@ def f(shared_args,private_args):
     from theano.tensor.shared_randomstreams import RandomStreams
 ...
 ```
-That's it.  After binding your GPU process, proceed as normal.  The example script below uses two GPUs to independently construct and fit two [logistic regression](http://deeplearning.net/software/theano/tutorial/examples.html#a-real-example-logistic-regression) models.  The script does not take into account use cases that include communication between sub-processes, nor does it perform any post-processing on the output of each sub-process.  If you need to perform inter-process communication, the Manager (declared in the parent process) can provide a safe and easy way to do this.  
+That's it!  After calling `theano.sandbox.cuda.use(private_args['gpu'])`, proceed as you normally would in any theano script.  
 
-Here is the script in full:
+The example below does not take into account use cases that include communication between sub-processes, nor does it perform any post-processing on the output of each sub-process.  If you need to perform inter-process communication, the Manager (declared in the parent, see below) can provide a safe and easy way to do this.  
+
 ```python
 """ Test script that uses two GPUs, one per sub-process,
 via the Python multiprocessing module.  Each GPU fits a logistic regression model. """
