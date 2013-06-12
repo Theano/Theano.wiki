@@ -147,3 +147,25 @@ if __name__ == '__main__':
     p.join()
     q.join()
 ```
+
+You can also use Queue to transfer data between process. One user create batch of data on the CPU and processed on the GPU. A sketch of this is:
+```
+import multiprocessing, time
+def batchBuilderThread(q):
+    while True: ##Create batches of data to be processed,
+        time.sleep(10) ##Assume this step is slow.
+        batch=[1,2]
+        q.put(batch) ##Put batches into a queue
+
+batchQueue=multiprocessing.Queue(20) ##Avoids running out of RAM
+threads=[multiprocessing.Process(
+        target=batchBuilderThread,
+        args=(batchQueue,))
+         for i in xrange(multiprocessing.cpu_count())]
+for thread in threads:
+    thread.start()  ## Create batches in parallel
+
+while True:
+    batch=batchQueue.get()
+    print batch[0]+batch[1]  ##Process batches one at a time
+```
