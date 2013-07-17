@@ -29,7 +29,7 @@ mingw-get install gcc-fortran
 
 Ok, this page described how I got PyCuda working on Windows.  Theano ''can'' integrate with PyCuda but it may or may not be necessary.  PyCuda can also be used in conjuction with numpy to get GPU computing without using Theano.  There are trade-offs with that approach (less library complexity by removing Theano from the software stack; more implementation difficulty in numerics and manual GPU tasking).
 
-While there is an external wiki page on installing PyCuda [http://wiki.tiker.net/PyCuda/Installation/Windows] it turns out that the directions for installing PyOpenGL [http://wiki.tiker.net/PyOpenCL/Installation/Windows] are closer to the mark (mainly because they are more recently updated, I think).  The important pieces are listed here.
+While there is an external wiki page on installing PyCuda [http://wiki.tiker.net/PyCuda/Installation/Windows] it turns out that the directions for installing PyOpenCL [http://wiki.tiker.net/PyOpenCL/Installation/Windows] are closer to the mark (mainly because they are more recently updated, I think).  The important pieces are listed here.
 
 These instructions build a 32-bit pycuda library.  There is a small change (in siteconf.py, below, change Win32 to x64) to build for 64-bit, but while this seems to make progress as far as PyCuda, it fails for theano (as of JK's comments on 2012-07-31).
 
