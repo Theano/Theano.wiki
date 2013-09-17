@@ -7,13 +7,14 @@
 | SciPy    | csr, csc, bsr, coo, dia, dok, lil |    CPU | [Doc](http://docs.scipy.org/doc/scipy/reference/sparse.html) |
 | Theano   | csr, csc  | CPU (GPU in development) | [Doc](http://www.deeplearning.net/software/theano/tutorial/sparse.html)
 | PyCUDA | ? | GPU | [sparse matrix-vector multiplication(spmv) and linear system solving code](http://documen.tician.de/pycuda/misc.html?highlight=sparse)
-| MKL sparse | ? | CPU | [Overview](http://software.intel.com/en-us/articles/intel-mkl-sparse-blas-overview)
+| MKL sparse | csr, csc, coo, dia, sky, bsr | CPU | [Overview](http://software.intel.com/en-us/articles/intel-mkl-sparse-blas-overview)
 
 Format:
-* bsr: Block Sparse Row matrix
+* bsr: Block Sparse Row matrix. This format is similar to the CSR format. Nonzero entries in the BSR are square dense blocks.
 * coo: A sparse matrix in COOrdinate format.
 * csc: Compressed Sparse Column matrix
 * csr: Compressed Sparse Row matrix
 * dia: Sparse matrix with DIAgonal storage
 * dok: Dictionary Of Keys based sparse matrix.
 * lil: Row-based linked list sparse matrix
+* sky: Skyline format. Used for storing triangular factors in various LU decompositions.
