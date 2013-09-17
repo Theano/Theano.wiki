@@ -1,7 +1,4 @@
-https://github.com/nitishsrivastava/deepnet/blob/master/cudamat/cudamat_kernels.cu#L370
-
-|implementation|author|platform|
-|deep net|Nitish Srivastava|GPU|
+[Another list of sparse software](https://www.cise.ufl.edu/research/sparse/)
 
 | Name     | Format*        | Platform  | Code/URL |
 | -------- |:-------------:|:-----:| ---- |
