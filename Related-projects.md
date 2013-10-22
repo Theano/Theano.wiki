@@ -16,6 +16,7 @@ Please feel free to add to this list!
 
 ### Toolkits / ops
 
+* [Hessian Free](https://github.com/boulanni/theano-hf): Code to implement Hessian-Free model
 * [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): A GPU-friendly 3D convolution implementation based on Conv2D.
 * [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
 
