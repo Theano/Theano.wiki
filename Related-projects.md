@@ -7,6 +7,7 @@ Please feel free to add to this list!
 ### Libraries built on Theano
 
 * [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
+* [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
 * [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
 * [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
 * [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
