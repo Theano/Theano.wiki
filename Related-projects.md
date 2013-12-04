@@ -9,7 +9,7 @@ Please feel free to add to this list!
 * [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
 * [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
 * [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
-* [theano-rnn](https://github.com/bayerj/theano-rnn): Recurrent neural network implementation.
+* [theano-rnn](https://github.com/bayerj/theano-rnn) [theano-rnn](https://github.com/gwtaylor/theano-rnn): Recurrent neural network implementation. (2 differents implementations)
 * [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
 * [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
