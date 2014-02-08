@@ -17,9 +17,15 @@ BSD 3-clause
 # What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure 
 we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
 
+https://github.com/Theano/Theano/wiki/Gsoc2014
+
 # What is the main development mailing list for your organization?
 
+theano-dev@googlegroups.com
+
 # What is the main IRC channel for your organization?
+
+We use a user mailing list theano-user@googlegroups.com
 
 # Who will be your backup organization administrator?
 
