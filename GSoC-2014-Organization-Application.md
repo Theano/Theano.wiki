@@ -80,7 +80,7 @@ We will highly encourage students to submit a PR before their proposal. For this
 
 Doing even a trivial PR will force communication between the applying student and the mentors. Students that aren't able to do a minimal PR probably will spend too much time learning the basics to produce good work during the summer.
 
-We will request students to blog every week about their work. This will give them to habit to contact with the full community and not just their mentor. We will also request that they have a good communication with their mentor about the advancement. We will highly encourage those student/mentor communication to be open to the full
+We will request students to blog every week about their work. This will give them the habit to contact with the full community and not just their mentor. We will also request that they have a good communication with their mentor about the advancement. We will highly encourage those student/mentor communication to be open to the full
 community. Other organizations have found that students that communicate in such a fashion stay longer with their projects after the summer. So we are going in that direction. This will also allow other people in the community stay up to date and possibly give other suggestion.
 
 # Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
