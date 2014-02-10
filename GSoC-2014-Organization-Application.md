@@ -1,3 +1,8 @@
+# Our own note:
+
+Mentors: Fred, Arnaud
+back-up mentors: Yann D., (Razvan as a last resort)
+
 # Describe your organization.
 
 Theano is a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. It is widely-used in the machine learning domain and is used as the basis of some widely known libraries such as Pylearn2[1] and pymc 3[2]. There is also a deep learning tutorial based on Theano[3].
