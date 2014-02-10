@@ -9,9 +9,9 @@ Some of its key features include:
 - optimizations for speed and stability: get the right result for near-limit expression like log(1+x)
 - dynamic C code generation: faster evaluation of your expressions.
 
-[1] http://deeplearning.net/software/pylearn2/
-[2] https://github.com/pymc-devs/pymc/tree/pymc3
-[3] http://deeplearning.net/tutorial/
+- [1] http://deeplearning.net/software/pylearn2/
+- [2] https://github.com/pymc-devs/pymc/tree/pymc3
+- [3] http://deeplearning.net/tutorial/
 
 # Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 
