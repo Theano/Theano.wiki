@@ -40,6 +40,10 @@ We use a user mailing list theano-user@googlegroups.com
 
 # What criteria did you use to select the mentors? Please be as specific as possible.
 
+The project is in the unique position of being developed by a university laboratory and therefore has a lot of contributors, but they often end up leaving after their degree is finished.  We do have a couple of full-time employees which are the primary pool of mentors for this year.  Some of the more senior members of the lab will be selected as back-up mentors to make sure there will always be someone available for the students.
+
+We will also encourage students to communicate directly with the community though the mailing list rather than directly to their mentors.
+
 # What is your plan for dealing with disappearing students? Please be as specific as possible.
 
 # What is your plan for dealing with disappearing mentors? Please be as specific as possible.
