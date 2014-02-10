@@ -48,6 +48,10 @@ We will also encourage students to communicate directly with the community thoug
 
 # What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 
+Both of our mentors are full-time employees and therefore should not vanish without trace, but in the unlikely event this happens we have selected back-up mentors amongst the senior members of the lab that are prepared to step in whenever they need.
+
+Also, students are encouraged to ask for help on the mailing list when they need something.  If a mentor becomes temporarily less available it will not be a huge issue since the rest of the community will be there to answer questions.
+
 # What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
 # Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
