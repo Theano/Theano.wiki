@@ -106,17 +106,8 @@ N/A
 
 # What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
-From other organization report, what they found is that including
-student's in the community during the summer help keep them
-contributing. So we will try to build with them a feeling that they
-are part of the community.
+From other organizations reports, what they found is that including students in the community during the summer helps to keep them contributing. So we will try to make them feel they are part of the community.
 
-Another important factor is that we valuate and recognize contribution
-and suggestion in our community from every body. That way people feel
-welcome to stay and contribute.
+Another important factor is that we valuate and recognize contributions and suggestions in our community from everybody. That way people feel welcome to stay and contribute.
 
-We will also tell that we would appreciate if they stay in our
-community and continue to contribute. We can't force that (and that
-would be bad), but making it clear that it will be highly appreciated
-can influence them to stay. They will see a futur for them in our
-community.
+We will also tell that we would appreciate if they stay in our community and continue to contribute. We can't force that (and that would be bad), but making it clear that it will be highly appreciated can influence them to stay. They will see a future for them in our community.
