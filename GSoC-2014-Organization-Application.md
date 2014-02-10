@@ -96,7 +96,7 @@ N/A
 # What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
 From other organization report, what they found is that including
-student's it the community during the summer help keep them
+student's in the community during the summer help keep them
 contributing. So we will try to build with them a feeling that they
 are part of the community.
 
