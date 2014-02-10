@@ -40,8 +40,7 @@ No
 
 BSD 3-clause
 
-# What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure 
-we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
+# What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2014.**
 
 https://github.com/Theano/Theano/wiki/Gsoc2014
 
