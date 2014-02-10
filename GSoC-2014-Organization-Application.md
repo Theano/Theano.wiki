@@ -1,6 +1,6 @@
 # Describe your organization.
 
-Theano is a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. It is widely-used in the machine learning domain and is used as the basis of some widely known libraries such as pylearn2 and pymc 3.
+Theano is a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. It is widely-used in the machine learning domain and is used as the basis of some widely known libraries such as Pylearn2[1] and pymc 3[2]. There is also a deep learning tutorial based on Theano[3].
 
 Some of its key features include:
 
@@ -8,6 +8,10 @@ Some of its key features include:
 - automatic differentiation: theano does your derivatives and produces an expression for the gradient automatically.
 - optimizations for speed and stability: get the right result for near-limit expression like log(1+x)
 - dynamic C code generation: faster evaluation of your expressions.
+
+[1] http://deeplearning.net/software/pylearn2/
+[2] https://github.com/pymc-devs/pymc/tree/pymc3
+[3] http://deeplearning.net/tutorial/
 
 # Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 
