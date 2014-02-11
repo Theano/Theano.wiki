@@ -58,7 +58,7 @@ Arnaud Bergeron
 
 # What criteria did you use to select the mentors? Please be as specific as possible.
 
-The project is in the unique position of being developed by a university laboratory and therefore has a lot of contributors, but they often end up leaving after their degree is finished.  We do have a couple of full-time employees which are the primary pool of mentors for this year.  Some of the more senior members of the lab will be selected as back-up mentors to make sure there will always be someone available for the students.
+The project is in the unique position of being developed by a university research group and therefore has a lot of contributors, but they often end up leaving after their degree is finished.  We do have a couple of full-time employees which are the primary pool of mentors for this year.  Some of the more senior members of the lab will be selected as back-up mentors to make sure there will always be someone available for the students.
 
 We will also encourage students to communicate directly with the community though the mailing list rather than directly to their mentors.
 
@@ -107,6 +107,6 @@ N/A
 
 From other organizations reports, what they found is that including students in the community during the summer helps to keep them contributing. So we will try to make them feel they are part of the community.
 
-Another important factor is that we valuate and recognize contributions and suggestions in our community from everybody. That way people feel welcome to stay and contribute.
+Another important factor is that we evaluate and recognize contributions and suggestions in our community from everybody. That way people feel welcome to stay and contribute.
 
 We will also tell that we would appreciate if they stay in our community and continue to contribute. We can't force that (and that would be bad), but making it clear that it will be highly appreciated can influence them to stay. They will see a future for them in our community.
