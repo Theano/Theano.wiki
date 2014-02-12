@@ -60,9 +60,8 @@ Arnaud Bergeron
 
 # What criteria did you use to select the mentors? Please be as specific as possible.
 
-The project is in the unique position of being developed by a university research group and therefore has a lot of contributors, but they often end up leaving after their degree is finished.  We do have a couple of full-time employees which are the primary pool of mentors for this year.  Some of the more senior members of the lab will be selected as back-up mentors to make sure there will always be someone available for the students.
+We selected mentors on the basis of their familiarity with the code, familiarity with particular application areas, and their stability / reliability. Frederic Bastien is a full-time employee of the University, and has overseen all aspects of Theano's development for several years.  Arnaud Bergeron is also a full-time employee, and has worked extensively with Theano for the last few years, especially on the nascent OpenCL support. James Bergstra was one of the original designers of the library, and has continued to be active in the design of Theano and related libraries in the Python machine-learning space.
 
-We will also encourage students to communicate directly with the community though the mailing list rather than directly to their mentors.
 
 # What is your plan for dealing with disappearing students? Please be as specific as possible.
 
@@ -82,9 +81,9 @@ after failed attempts to fix the issue.
 
 # What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 
-Both of our mentors are full-time employees and therefore should not vanish without trace, but in the unlikely event this happens we have selected back-up mentors amongst the senior members of the lab that are prepared to step in whenever they need.
+The machine learning research lab that supports Theano's development, has several full-time faculty and postdocs, tens of students, and two of the proposed mentors are full-time employees of the lab. In the unlikely event that the mentors disappear, there are several other qualified people that are capable and interested in standing in to ensure the GSoC projects are successful.
 
-Also, students are encouraged to ask for help on the mailing list when they need something.  If a mentor becomes temporarily less available it will not be a huge issue since the rest of the community will be there to answer questions.
+Students will be encouraged to ask for help on the mailing list when they need something. If a mentor becomes less available, even temporarily, the rest of the community will be there to help.
 
 # What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
