@@ -79,6 +79,8 @@ If a student stops being responsive, we will ask him daily reports to make sure 
 If this doesn't fix the problem, we will raise this to GSoC mailing list as other organization have already faced this. They could have good suggestion to help us. As the last resort, we will need to fail the student. But we will make sure the student is not surprised by this, by explicitly warning him about this possibility
 after failed attempts to fix the issue.
 
+Our experience in a large research lab with contributors around the world has given us lots of experience in dealing with various communication gaps in constructive ways.
+
 # What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 
 The machine learning research lab that supports Theano's development, has several full-time faculty and postdocs, tens of students, and two of the proposed mentors are full-time employees of the lab. In the unlikely event that the mentors disappear, there are several other qualified people that are capable and interested in standing in to ensure the GSoC projects are successful.
@@ -87,7 +89,11 @@ Students will be encouraged to ask for help on the mailing list when they need s
 
 # What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
-We will highly encourage students to submit a PR before their proposal. For this first year, making this a hard requirement will be though, as potential students might not have seen Theano as a possible mentor organization and won't have as much time to do this as with veteran organization. We will still push in that direction, even if the contribution is very small(typos, trivial stuff). For students without a code contribution, we will ask for another source to evaluate their programming skill.
+**XXX This should be tightened up, made more direct, e.g.**:
+* prefer applicants who have a vested interest in using Theano afterward (e.g. for their research)
+* prefer applicants who have worked on related projects, and want to build bridges
+
+We will highly encourage students to submit a PR before their proposal. For this first year, making this a hard requirement will be tough, as potential students might not have seen Theano as a possible mentor organization and won't have as much time to do this as with veteran organization. We will still push in that direction, even if the contribution is very small(typos, trivial stuff). For students without a code contribution, we will ask for another source to evaluate their programming skill.
 
 Doing even a trivial PR will force communication between the applying student and the mentors. Students that aren't able to do a minimal PR probably will spend too much time learning the basics to produce good work during the summer.
 
