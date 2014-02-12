@@ -5,12 +5,14 @@
 
 # Describe your organization.
 
-Theano is a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. It is widely-used in the machine learning domain and is used as the basis of some widely known libraries such as Pylearn2[1] and pymc 3[2]. There is also a deep learning tutorial based on Theano[3].
+Theano is a critical component at the root of an ecosystem of machine learning projects, including PyLearn2[1], PyMC[2], HyperOpt[3], and the Deep Learning Tutorial [4]. It is a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently, on GPU or CPU. Theano has been in development and active use since 2008, and has achieved significant adoption across a range of industrial and research settings (at least 6K downloads per month).
 
-Some of its key features include:
+The core contributors are based at the University of Montreal, and they are complemented by an active user community that contributes code, issues and fixes via github.
+
+Some of Theano's key features include:
 
 - transparent GPU usage: run your code on the GPU for a speedup up to 140x (float32 only).
-- automatic differentiation: theano does your derivatives and produces an expression for the gradient automatically.
+- automatic differentiation: Theano does your derivatives and produces an expression for the gradient automatically.
 - optimizations for speed and stability: get the right result for near-limit expression like log(1+x)
 - dynamic C code generation: faster evaluation of your expressions.
 
@@ -18,15 +20,15 @@ Some of its key features include:
 
 [2] https://github.com/pymc-devs/pymc/tree/pymc3
 
-[3] http://deeplearning.net/tutorial/
+[3] http://hyperopt.github.io/hyperopt
+
+[4] http://deeplearning.net/tutorial/
 
 # Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 
-We are applying to find more contributors to help us develop Theano. Some of the projects in our ideas page aren't new, but we did not find the time to implement them. Having more people contributing would be highly beneficial.
+Theano has grown to be quite popular, and with that popularity comes a broader diversity of use cases than the original designers anticipated. Theano is being pushed to its limits in several respects, and we have identified a few specific development efforts that could be useful to a lot of people. The support of the GSoC program would allow us to attract some talented people to *improve internal code organization*, *improve code documentation*, *scale to larger programs* and *extend support for OpenCL* to complement our current CUDA code generation. This will help us to grow our base of knowledgeable developers and ensure continued good health of our project.
 
-We also hope that participating in GSoC will help propagate knowledge about Theano's existence.
-
-As you know, this will help the students by giving them more experience in software development on a mature project and in open source collaboration while being paid.
+Of course, working with smart people can also lead to all sorts of unexpected interesting outcomes, and we welcome those too!
 
 # Has your organization participated in past Google Summer of Codes? (yes/no)
 
