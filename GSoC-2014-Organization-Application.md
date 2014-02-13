@@ -89,16 +89,14 @@ Students will be encouraged to ask for help on the mailing list when they need s
 
 # What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
-**XXX This should be tightened up, made more direct, e.g.**:
-* prefer applicants who have a vested interest in using Theano afterward (e.g. for their research)
-* prefer applicants who have worked on related projects, and want to build bridges
-
 We will highly encourage students to submit a PR before their proposal. For this first year, making this a hard requirement will be tough, as potential students might not have seen Theano as a possible mentor organization and won't have as much time to do this as with veteran organization. We will still push in that direction, even if the contribution is very small(typos, trivial stuff). For students without a code contribution, we will ask for another source to evaluate their programming skill.
 
 Doing even a trivial PR will force communication between the applying student and the mentors. Students that aren't able to do a minimal PR probably will spend too much time learning the basics to produce good work during the summer.
 
 We will request students to blog every week about their work. This will give them the habit to contact with the full community and not just their mentor. We will also request that they have a good communication with their mentor about the advancement. We will highly encourage those student/mentor communication to be open to the full
 community. Other organizations have found that students that communicate in such a fashion stay longer with their projects after the summer. So we are going in that direction. This will also allow other people in the community stay up to date and possibly give other suggestion.
+
+We will also prefer applicants who have a vested interest in using Theano afterward (e.g. for their research) and applicants who have worked on related projects, and want to build bridges.
 
 # Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
