@@ -1,7 +1,7 @@
 # Our own note:
 
 * Mentors: Fred, Arnaud, James
-* back-up mentors: Yann D., (Razvan as a last resort)
+* back-up mentors: Yann D., (Razvan as a last resort, David WF is his intership allow)
 
 # Describe your organization.
 
