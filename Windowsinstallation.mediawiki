@@ -121,7 +121,7 @@ print a_gpu
 Open up a git-bash shell and execute:
 ```sh
 # from git-bash shell
-% git clone git://github.com/Theano.
+% git clone git://github.com/Theano/Theano.git
 ```
 
 (I believe the following is fixed in HEAD as of 2012-08-01:)
