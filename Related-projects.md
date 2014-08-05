@@ -13,7 +13,7 @@ Please feel free to add to this list!
 * [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
 * [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
-* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge witch also try to statically schedule the operation onto heterogeneous hardware.
+* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
 * [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
 
 ### Appications
