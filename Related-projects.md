@@ -22,6 +22,7 @@ Please feel free to add to this list!
 
 ### Toolkits / ops
 
+* [Artificial Dataset Generation](http://creative-punch.net/2014/08/artificial-dataset-machine-learning-python/): this dataset generation can be used to do emperical measurements of Machine Learning algorithms.
 * [Hessian Free](https://github.com/boulanni/theano-hf): Code to implement Hessian-Free model
 * [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
 
