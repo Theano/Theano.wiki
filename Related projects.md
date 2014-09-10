@@ -1,0 +1,40 @@
+Please feel free to add to this list!
+
+### Tutorials and sample code
+
+* [Deep Learning Tutorials](https://github.com/lisa-lab/DeepLearningTutorials): A great intro to Theano. There's a [companion website](http://deeplearning.net/tutorial/gettingstarted.html).
+
+### Libraries built on Theano
+
+* [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
+* [sklearn-theano](http://sklearn-theano.github.io/): A sklearn interface for preprocessing using learnt models that use Theano.
+* [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
+* [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
+* [GroundHog](https://github.com/lisa-groundhog/GroundHog/network): An RNN framework.
+* [theano-rnn](https://github.com/bayerj/theano-rnn) [theano-rnn](https://github.com/gwtaylor/theano-rnn): Recurrent neural network implementation. (2 differents implementations)
+* [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
+* [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
+* [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
+* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
+* [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
+
+### Appications
+* [2D Pose Estimation (ICLR 2014)](https://github.com/stencilman/deep_nets_iclr04): Learning Human Pose Estimation Features with Convolutional Networks (http://arxiv.org/abs/1312.7302). Includes code to download and process data, train and test the model.
+* [Galaxy morphology prediction](https://github.com/benanne/kaggle-galaxies): winning solution for the [Galaxy Zoo Challenge](http://www.kaggle.com/c/galaxy-zoo-the-galaxy-challenge) on Kaggle.
+
+### Toolkits / ops
+
+* [Artificial Dataset Generation](http://creative-punch.net/2014/08/artificial-dataset-machine-learning-python/): this dataset generation can be used to do emperical measurements of Machine Learning algorithms.
+* [Hessian Free](https://github.com/boulanni/theano-hf): Code to implement Hessian-Free model
+* [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
+
+### Deprecated software 
+
+* [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
+* [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): (Now integrated in Theano) A GPU-friendly 3D convolution implementation based on Conv2D.
+
+### Github Search
+
+Didn't find what you were looking for? Try a github search:
+
+* [Search github for 'Theano'](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
