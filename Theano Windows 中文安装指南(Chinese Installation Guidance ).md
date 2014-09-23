@@ -20,7 +20,7 @@
  
 * [Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)
 * [AnacondaCE](http://www.continuum.io/downloads)
-* [Canopy](https://enthought.com/products/canopy/)  
+* [Canopy](https://enthought.com/products/canopy/)
 * [Python(x,y)](pythonxy.com)
 
 5. 如果没有安装以上Distribution, 请使用pip安装Numpy和Scipy  
@@ -35,7 +35,7 @@
 
 2. 最新版本安装:(需要[git](http://git-scm.com/download))
 
-`Use Git Bash Shell`
+`# Use Git Bash Shell`  
 `git clone git://github.com/Theano/Theano.git`  
 
 并且将Theano的文件夹目录添加(或编辑)到PYTHONPATH 环境变量中去, 并且重启命令行窗口, 使用如下命令查看是否安装成功:
@@ -48,7 +48,7 @@
 `ldflags =`  
 `# ldflags = -lopenblas # placeholder for openblas support` 
 
-如果在运行Theano的时候产生_error: ‘assert’ was not declared in this scope_, 则需要再添加如下内容:
+如果在运行Theano的时候产生_error: ‘assert’ was not declared in this scope_, 则需要再添加如下内容:  
 `[gcc]`  
 `cxxflags = -IC:\MinGW\include`  
  
