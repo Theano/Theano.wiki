@@ -7,7 +7,7 @@
   
 2. 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具. 
  
-3. 安装[MinGW](http://www.mingw.org/wiki/Getting_Started)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来笔仙一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
+3. 安装[MinGW](http://www.mingw.org/wiki/Getting_Started)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来避免一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
 
     `% mingw-get update`  
     `% mingw-get upgrade gcc`   
