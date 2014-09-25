@@ -4,7 +4,8 @@ Items of interest:
 
 * [Cookbook](wiki/Cookbook)
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
-* [Windows Installation] (wiki/WindowsInstallation)
+* [Windows Installation](wiki/WindowsInstallation)
+* [Windows 中文安装指南](wiki/Theano-Windows-中文安装指南(Chinese-Installation-Guidance-))Windows Installation Chinese Version
 * [Development News](wiki/DevNews)
 * Google Summer of Code
   * [Google Summer of Code 2014 projects idea](wiki/GSoC2014)
