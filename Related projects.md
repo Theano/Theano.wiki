@@ -17,7 +17,11 @@ Please feel free to add to this list!
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
 * [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
+
+
+### Models
 * [Dropout](https://github.com/mdenil/dropout)
+* [NADE/RNADE](http://www.benignouria.com/en/research/) Check the paper/code for RNADE
 
 ### Appications
 * [2D Pose Estimation (ICLR 2014)](https://github.com/stencilman/deep_nets_iclr04): Learning Human Pose Estimation Features with Convolutional Networks (http://arxiv.org/abs/1312.7302). Includes code to download and process data, train and test the model.
