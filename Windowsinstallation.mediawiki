@@ -9,9 +9,9 @@ I've broken this guide into two steps:  (1)  installing PyCuda and dependencies 
 % echo $PATH | sed -i "s|:|\\n|g" # display elements of $PATH one line at a time
 ```
 
-= Install MingW (and upgrade gcc) =
+= Install MinGW (and upgrade gcc) =
 
-This is needed for the "Install Theano" steps, but I have it before PyCuda because having a unix-like shell is really useful for some debugging and editing tasks.  Similarly, I recommend having cygwin around, but I'm not going to layout those instructions.  Basic installation of MingW is covered at [http://www.mingw.org/wiki/Getting_Started].
+This is needed for the "Install Theano" steps, but I have it before PyCuda because having a unix-like shell is really useful for some debugging and editing tasks.  Similarly, I recommend having cygwin around, but I'm not going to layout those instructions.  Basic installation of MinGW is covered at [http://www.mingw.org/wiki/Getting_Started].
 
 I had to upgrade my gcc from gcc-4.5.x to gcc-4.7.x.  You might not need to do that if the current mingw installer pulls the latest version for you.  I believe you need the 4.7.x or greater to avoid some compilation errors.  If you do need to upgrade, you can do this after starting MingW (from [http://mingw-users.1079350.n2.nabble.com/MinGW-GCC-4-6-1-released-td6795171.html]):
 
