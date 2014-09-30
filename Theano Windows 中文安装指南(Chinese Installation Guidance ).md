@@ -14,17 +14,17 @@
 
 2. 安装Python Distribution(Python Distribution是集成了诸多依赖包的Python版本), 若不想安装此部分, 请看步骤三: 
 
-* 推荐安装[AnacondaCE](http://www.continuum.io/downloads)  
-* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)  
+	* 推荐安装[AnacondaCE](http://www.continuum.io/downloads)  
+	* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)  
 (如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书)  
 
 3. 如果没有安装以上Distribution, 请安装如下软件:
 
-* 安装[Python](www.python.org) 2.X 版本  
-* 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具.
-* 使用pip安装Numpy和Scipy  
-`pip install numpy`  
-`pip install scipy`
+	* 安装[Python](www.python.org) 2.X 版本  
+	* 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具.
+	* 使用pip安装Numpy和Scipy  
+	`pip install numpy`  
+	`pip install scipy`
 
 ## 安装Theano
 
@@ -41,18 +41,16 @@
 3. 然后在你的根目录(e.g., C:\Users\<you></you>\), 创建一个叫做.theanorc(或者.theanorc.txt)文件, 并编辑其内容为:    
 `[blas]`  
 `ldflags =`  
-`# ldflags = -lopenblas # placeholder for openblas support` 
-
+`# ldflags = -lopenblas # placeholder for openblas support`  
 如果在运行Theano的时候产生_error: ‘assert’ was not declared in this scope_, 则需要再添加如下内容:  
 `[gcc]`  
 `cxxflags = -IC:\MinGW\include`  
  
 ## 使用GPU(仅在Visual Studio 下运行):
 
-1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):  
-* CUDA 6.5 (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
-* 可选: The CUDA GPU Computing SDK (32-bit/64-bit matches your python ). 
-
+1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):
+	* CUDA 6.5 (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
+	* 可选: The CUDA GPU Computing SDK (32-bit/64-bit matches your python ). 
 2. 安装Visual Studio(或者Visual C++)
 
 3. 根据Nvidia 网站的_CUDA Getting Started Guide_, 利用Visual Studio编译Cuda代码. (如果这一步没有成功, Theano将可能不能编译GPU代码). 
@@ -62,18 +60,15 @@
 `flags=-LC:\Python26\libs`  
 `compiler_bindir=C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin`  
 
-5. 使用Visual Studio命令行工具(在“Visual Studio Tools”文件夹下). 在Python中运行_"import theano.sandbox.cuda"_. 将会编译第一个Cuda文件, 并且没有错误产生.
-
-简单测试GPU计算: 首先编辑Theano的配置文件:
-
+5. 使用Visual Studio命令行工具(在“Visual Studio Tools”文件夹下). 在Python中运行_"import theano.sandbox.cuda"_. 将会编译第一个Cuda文件, 并且没有错误产生.  
+简单测试GPU计算: 首先编辑Theano的配置文件:  
 `[global]`  
 `device = gpu`  
 `floatX = float32`  
-
 然后运行theano/misc/check_blas.py测试文件.
 
 6. 相关推荐: PyCuda, OpenCL
 
 ## FAQ:
 
-### If any questions about this page, contact: xljroy@gmail.com
+##### If any questions about this page, contact: xljroy@gmail.com
