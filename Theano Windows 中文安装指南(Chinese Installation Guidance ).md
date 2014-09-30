@@ -2,12 +2,8 @@
 ---
 
 ## 安装前准备:
-
-1. 安装[Python](www.python.org): 2.x版本.
-  
-2. 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具. 
  
-3. 安装[MinGW](http://www.mingw.org/wiki/Getting_Started)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来避免一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
+1. 安装[MinGW](http://www.mingw.org/wiki/Getting_Started)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来避免一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
 
     `% mingw-get update`  
     `% mingw-get upgrade gcc`   
@@ -16,13 +12,17 @@
     `# we also need Fortran for building BLAS`  
     `mingw-get install gcc-fortran`  
 
-4. 安装任意一个Python Distribution 或者不安装: Python Distribution是集成了诸多依赖包的Python版本, 如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书, 如果不具备以上两种资格, 推荐安装AnacondaCE版本.
- 
-* [Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)
-* [AnacondaCE](http://www.continuum.io/downloads)
-* [Canopy](https://enthought.com/products/canopy/)
+2. 安装Python Distribution(Python Distribution是集成了诸多依赖包的Python版本), 若不想安装此部分, 请看步骤三: 
 
-5. 如果没有安装以上Distribution, 请使用pip安装Numpy和Scipy  
+* 推荐安装[AnacondaCE](http://www.continuum.io/downloads) 
+* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)
+(如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书)
+  
+3. 如果没有安装以上Distribution, 请安装如下软件:
+
+* 安装[Python](www.python.org) 2.X 版本  
+* 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具.
+* 使用pip安装Numpy和Scipy  
 `pip install numpy`  
 `pip install scipy`
 
@@ -42,7 +42,7 @@
 `Return Theano Directory`  
 `C:\Users\login>echo %PYTHONPATH%`
 
-3. 然后在你的根目录(e.g., C:\Users\<you></you>\), 创建一个叫做.theanorc 文件, 并编辑其内容为:    
+3. 然后在你的根目录(e.g., C:\Users\<you></you>\), 创建一个叫做.theanorc(或者.theanorc.txt)文件, 并编辑其内容为:    
 `[blas]`  
 `ldflags =`  
 `# ldflags = -lopenblas # placeholder for openblas support` 
@@ -53,11 +53,10 @@
  
 ## 使用GPU(仅在Visual Studio 下运行):
 
-1. 安装[Cuda](http://www.nvidia.cn/object/cuda_get_cn_old.html):
+1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):
 
-* The Developer Drivers (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
-* The CUDA Toolkit (32-bit even if your Windows is 64-bit, as it must match your Python installation).  
-* The GPU Computing SDK (32-bit as well). 
+* CUDA 6.5 (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
+* 可选: The CUDA GPU Computing SDK (32-bit/64-bit matches your python ). 
 
 2. 安装Visual Studio(或者Visual C++)
 
