@@ -14,10 +14,10 @@
 
 2. 安装Python Distribution(Python Distribution是集成了诸多依赖包的Python版本), 若不想安装此部分, 请看步骤三: 
 
-* 推荐安装[AnacondaCE](http://www.continuum.io/downloads) 
-* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)
-(如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书)
-  
+* 推荐安装[AnacondaCE](http://www.continuum.io/downloads)  
+* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)  
+(如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书)  
+
 3. 如果没有安装以上Distribution, 请安装如下软件:
 
 * 安装[Python](www.python.org) 2.X 版本  
@@ -28,17 +28,13 @@
 
 ## 安装Theano
 
-1. 基础发行版本安装:
+1. 基础发行版本安装:  
+`pip install theano`  
 
-`pip install theano`
-
-2. 最新版本安装:(需要[git](http://git-scm.com/download))
-
+2. 最新版本安装:(需要[git](http://git-scm.com/download))  
 `# Use Git Bash Shell`  
 `git clone git://github.com/Theano/Theano.git`  
-
-并且将Theano的文件夹目录添加(或编辑)到PYTHONPATH 环境变量中去, 并且重启命令行窗口, 使用如下命令查看是否安装成功:
-
+并且将Theano的文件夹目录添加(或编辑)到PYTHONPATH 环境变量中去, 并且重启命令行窗口, 使用如下命令查看是否安装成功:  
 `Return Theano Directory`  
 `C:\Users\login>echo %PYTHONPATH%`
 
@@ -53,8 +49,7 @@
  
 ## 使用GPU(仅在Visual Studio 下运行):
 
-1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):
-
+1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):  
 * CUDA 6.5 (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
 * 可选: The CUDA GPU Computing SDK (32-bit/64-bit matches your python ). 
 
@@ -62,8 +57,7 @@
 
 3. 根据Nvidia 网站的_CUDA Getting Started Guide_, 利用Visual Studio编译Cuda代码. (如果这一步没有成功, Theano将可能不能编译GPU代码). 
 
-4. 编辑Theano的配置文件, 添加如下内容:(具体内容应当对应你的Python版本和VS版本做适当修改)
-
+4. 编辑Theano的配置文件, 添加如下内容:(具体内容应当对应你的Python版本和VS版本做适当修改)  
 `[nvcc]`  
 `flags=-LC:\Python26\libs`  
 `compiler_bindir=C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin`  
