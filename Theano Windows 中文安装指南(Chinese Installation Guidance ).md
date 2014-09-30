@@ -21,7 +21,6 @@
 * [Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)
 * [AnacondaCE](http://www.continuum.io/downloads)
 * [Canopy](https://enthought.com/products/canopy/)
-* [Python(x,y)](pythonxy.com)
 
 5. 如果没有安装以上Distribution, 请使用pip安装Numpy和Scipy  
 `pip install numpy`  
