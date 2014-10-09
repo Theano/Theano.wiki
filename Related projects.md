@@ -23,7 +23,7 @@ Please feel free to add to this list!
 * [Dropout](https://github.com/mdenil/dropout)
 * [NADE/RNADE](http://www.benignouria.com/en/research/) Check the paper/code for RNADE
 
-### Appications
+### Applications
 * [2D Pose Estimation (ICLR 2014)](https://github.com/stencilman/deep_nets_iclr04): Learning Human Pose Estimation Features with Convolutional Networks (http://arxiv.org/abs/1312.7302). Includes code to download and process data, train and test the model.
 * [Galaxy morphology prediction](https://github.com/benanne/kaggle-galaxies): winning solution for the [Galaxy Zoo Challenge](http://www.kaggle.com/c/galaxy-zoo-the-galaxy-challenge) on Kaggle.
 
