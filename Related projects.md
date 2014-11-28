@@ -17,7 +17,7 @@ Please feel free to add to this list!
 * [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
 * [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
-
+* [theanet](https://github.com/rakeshvar/theanet): Uses Theano to build a convolutional neural network with features like 
 
 ### Models
 * [Dropout](https://github.com/mdenil/dropout)
