@@ -22,6 +22,7 @@ Please feel free to add to this list!
 ### Models
 * [Dropout](https://github.com/mdenil/dropout)
 * [NADE/RNADE](http://www.benignouria.com/en/research/) Check the paper/code for RNADE
+* [Alex's conv net](https://github.com/uoguelph-mlrg/theano_alexnet) Alex Krizhevsky Conv net in Theano.
 
 ### Applications
 * [2D Pose Estimation (ICLR 2014)](https://github.com/stencilman/deep_nets_iclr04): Learning Human Pose Estimation Features with Convolutional Networks (http://arxiv.org/abs/1312.7302). Includes code to download and process data, train and test the model.
