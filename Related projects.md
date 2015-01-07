@@ -3,6 +3,7 @@ Please feel free to add to this list!
 ### Tutorials and sample code
 
 * [Deep Learning Tutorials](https://github.com/lisa-lab/DeepLearningTutorials): A great intro to Theano. There's a [companion website](http://deeplearning.net/tutorial/gettingstarted.html).
+* [Using convolutional neural nets to detect facial keypoints tutorial](http://danielnouri.org/notes/2014/12/17/using-convolutional-neural-nets-to-detect-facial-keypoints-tutorial/)
 
 ### Libraries built on Theano
 
