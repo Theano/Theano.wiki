@@ -1,4 +1,4 @@
-Please feel free to add to this list!
+This list is far from complete. Please feel free to add to this list!
 
 ### Tutorials and sample code
 
@@ -36,6 +36,10 @@ Please feel free to add to this list!
 * [Hessian Free](https://github.com/boulanni/theano-hf): Code to implement Hessian-Free model
 * [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
 
+### Some specific function requested on the mailing list
+
+* [Nesterov's accelerated gradient](https://github.com/benanne/Lasagne/blob/master/lasagne/updates.py#L36)
+
 ### Deprecated software 
 
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
@@ -47,6 +51,3 @@ Didn't find what you were looking for? Try a github search:
 
 * [Search github for 'Theano'](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
 
-### Some specific function requested on the mailing list
-
-* [Nesterov's accelerated gradient](https://github.com/benanne/Lasagne/blob/master/lasagne/updates.py#L36)
