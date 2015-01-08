@@ -46,3 +46,7 @@ Please feel free to add to this list!
 Didn't find what you were looking for? Try a github search:
 
 * [Search github for 'Theano'](https://github.com/search?q=Theano&type=Everything&repo=&langOverride=&start_value=1)
+
+### Some specific function requested on the mailing list
+
+* [Nesterov's accelerated gradient](https://github.com/benanne/Lasagne/blob/master/lasagne/updates.py#L36)
