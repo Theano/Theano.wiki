@@ -40,6 +40,7 @@ This list is far from complete. Please feel free to add to this list!
 ### Some specific function requested on the mailing list
 
 * [Nesterov's accelerated gradient](https://github.com/benanne/Lasagne/blob/master/lasagne/updates.py#L36)
+ * [Adam's optimizer](https://github.com/dpkingma/nips14-ssl/blob/master/gpulearn_z_x.py#L411) Code to reproduce "Semi-Supervised Learning with Deep Generative Models" NIPS 2014 paper.
 
 ### Deprecated software 
 
