@@ -19,7 +19,8 @@ This list is far from complete. Please feel free to add to this list!
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
 * [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
 * [Theanet](https://github.com/rakeshvar/theanet): Theano based Convolutional Neural Network for image classification with Elastic Distortion & Noising of inputs, Dropout, Maxnorm Regularization, Softmax, Mixture of Gaussians outputs etc. 
-* [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks.
+* [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks but there are extensions for RNNs including LSTMs.
+* [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
 
 ### Models (not all models, only a few. Framework based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
