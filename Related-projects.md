@@ -1,5 +1,9 @@
 This list is far from complete. Please feel free to add to this list!
 
+### Could image
+
+* [Amazon GPU images](https://github.com/deeplearningparis/dl-machine)
+
 ### Tutorials and sample code
 
 * [Deep Learning Tutorials](https://github.com/lisa-lab/DeepLearningTutorials): A great intro to Theano. There's a [companion website](http://deeplearning.net/tutorial/gettingstarted.html).
