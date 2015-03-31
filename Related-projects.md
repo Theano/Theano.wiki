@@ -25,8 +25,9 @@ This list is far from complete. Please feel free to add to this list!
 * [Theanet](https://github.com/rakeshvar/theanet): Theano based Convolutional Neural Network for image classification with Elastic Distortion & Noising of inputs, Dropout, Maxnorm Regularization, Softmax, Mixture of Gaussians outputs etc. 
 * [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks but there are extensions for RNNs including LSTMs.
 * [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
+* [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
 
-### Models (not all models, only a few. Framework based on Theano have more)
+### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
 * [NADE/RNADE](http://www.benignouria.com/en/research/) Check the paper/code for RNADE
 * [Alex's conv net](https://github.com/uoguelph-mlrg/theano_alexnet) Alex Krizhevsky Conv net in Theano.
