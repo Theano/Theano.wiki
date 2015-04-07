@@ -2,7 +2,7 @@ This page describes how to use Python's multiprocessing module to drive multiple
 
 The key is to initialize theano specifying the CPU as the target device, and to later override the assigned device to a specified GPU.  According to a [discussion](https://groups.google.com/forum/?fromgroups#!topic/theano-users/YZ0Kt1KHaCY) on theano-users, this re-binding of devices can occur only once per process.  So this example would (probably) not work with threads, nor could it be used to do GPU switching.  
 
-Here is a generic .theanorc file, similar to the file I use:
+Here is a generic `.theanorc` file, similar to the file I use:
 
 ```
   [global]
@@ -148,8 +148,8 @@ if __name__ == '__main__':
     q.join()
 ```
 
-You can also use Queue to transfer data between process. One user create batch of data on the CPU and processed on the GPU. A sketch of this is:
-```
+You can also use `Queue` or a duplex `Pipe` (see [here](http://stackoverflow.com/questions/28896055) for differences) to transfer data between process. One user create batch of data on the CPU and processed on the GPU. A sketch of this is:
+```python
 import multiprocessing, time
 def batchBuilderThread(q):
     while True: ##Create batches of data to be processed,
@@ -169,3 +169,20 @@ while True:
     batch=batchQueue.get()
     print batch[0]+batch[1]  ##Process batches one at a time
 ```
+
+Note that on Unix, `multiprocessing.Process` in Python 2 and <3.4 will be a forked process (just `fork()`, without a following `exec()`). There are several libraries which can have problems with that and you can assume that in general any library is much less tested in a forked process environment, thus it will be more buggy in general.
+E.g. Numpy can have this problem ([here](https://github.com/numpy/numpy/issues/5752), [here](http://mail.scipy.org/pipermail/numpy-discussion/2015-March/072552.html), [here]()),
+and maybe even CUDA (thus Theano) itself.
+
+The solution is to start a fresh Python interpreter in the sub process (`fork()` + `exec()`). Python 3.4 supports that via the `spawn` option ([documentation](https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods)), as in:
+```python
+multiprocessing.set_start_method('spawn')
+```
+
+For earlier Python versions, you can use [this code](https://gist.github.com/albertz/4177e40d41cb7f9f7c68).
+It provides the class `ExecingProcess` which is modeled after `multiprocessing.Process`
+but does a fork+exec. 
+And there is `AsyncTask` which adds up a duplex pipe to this which works 
+with both `ExecingProcess` and the standard `multiprocessing.Process`. 
+
+On Windows, the multiprocessing module will anyway always do this, because there is no fork on Windows.
