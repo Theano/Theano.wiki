@@ -171,7 +171,7 @@ while True:
 ```
 
 Note that on Unix, `multiprocessing.Process` in Python 2 and <3.4 will be a forked process (just `fork()`, without a following `exec()`). There are several libraries which can have problems with that and you can assume that in general any library is much less tested in a forked process environment, thus it will be more buggy in general.
-E.g. Numpy can have this problem ([here](https://github.com/numpy/numpy/issues/5752), [here](http://mail.scipy.org/pipermail/numpy-discussion/2015-March/072552.html), [here]()),
+E.g. Numpy can have this problem ([here](https://github.com/numpy/numpy/issues/5752), [here](http://mail.scipy.org/pipermail/numpy-discussion/2015-March/072552.html), [here](http://mail.scipy.org/pipermail/numpy-discussion/2015-April/072659.html)),
 and maybe even CUDA (thus Theano) itself.
 
 The solution is to start a fresh Python interpreter in the sub process (`fork()` + `exec()`). Python 3.4 supports that via the `spawn` option ([documentation](https://docs.python.org/3/library/multiprocessing.html#contexts-and-start-methods)), as in:
