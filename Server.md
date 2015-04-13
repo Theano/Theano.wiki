@@ -1,0 +1,7 @@
+This page try to put in one place information about making a server that will use Theano.
+
+Mailing list thread [Advice on Theano as a webservice](https://groups.google.com/forum/#!topic/theano-users/qb4DAm3AGZI)
+
+[Not sure what it does, but was told it do it.](https://github.com/vdumoulin/morphing_faces)
+
+[Machine translation demp](http://www.google.com/url?q=http%3A%2F%2Flisa.iro.umontreal.ca%2Fmt-demo&sa=D&sntz=1&usg=AFQjCNGl2gLU-xOk1oN3sgkMOopJUpijoA) (used celery, [code](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fbartvm%2FGroundHog%2Ftree%2Fweb_demo%2Fexperiments%2Fnmt%2Fweb-demo&sa=D&sntz=1&usg=AFQjCNHDiyvJcQ53zutrvRDj1MC4DBGyxw))
