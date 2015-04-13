@@ -13,4 +13,4 @@ Items of interest:
   * [Google Summer of Code 2013 projects idea](wiki/GSoC2013)
 * [Using Multiple GPUs](https://github.com/Theano/Theano/wiki/Using-Multiple-GPUs)
 * [Sparse Implementation](wiki/Sparse) comparison/list of sparse CPU/GPU implementation.
-* [Server](wiki/Server)
+* [Servers](wiki/Server)
