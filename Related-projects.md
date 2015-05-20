@@ -1,6 +1,6 @@
 This list is far from complete. Please feel free to add to this list!
 
-### Could image
+### Cloud image
 
 * [Amazon GPU images](https://github.com/deeplearningparis/dl-machine)
 
