@@ -30,6 +30,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
 * [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 
+
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
 * [NADE/RNADE](http://www.benignouria.com/en/research/) Check the paper/code for RNADE
@@ -45,6 +46,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Artificial Dataset Generation](http://creative-punch.net/2014/08/artificial-dataset-machine-learning-python/): this dataset generation can be used to do emperical measurements of Machine Learning algorithms.
 * [Hessian Free](https://github.com/boulanni/theano-hf): Code to implement Hessian-Free model
 * [Janus](https://github.com/jlowin/janus): Janus is a tool that allows NumPy and Theano to be used simultaneously with no additional code. 
+* [Kaldi wrapper](https://github.com/janchorowski/kaldi-git/tree/python/src/python) They require boost::python
 
 ### Some specific function requested on the mailing list
 
