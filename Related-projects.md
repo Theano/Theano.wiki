@@ -28,6 +28,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks but there are extensions for RNNs including LSTMs.
 * [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
+* [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
