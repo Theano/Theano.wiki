@@ -179,10 +179,13 @@ The solution is to start a fresh Python interpreter in the sub process (`fork()`
 multiprocessing.set_start_method('spawn')
 ```
 
-For earlier Python versions, you can use [this code](https://gist.github.com/albertz/4177e40d41cb7f9f7c68).
+For earlier Python versions, you can use [this code (`TaskSystem` module)](https://gist.github.com/albertz/4177e40d41cb7f9f7c68).
 It provides the class `ExecingProcess` which is modeled after `multiprocessing.Process`
 but does a fork+exec. 
 And there is `AsyncTask` which adds up a duplex pipe to this which works 
-with both `ExecingProcess` and the standard `multiprocessing.Process`. 
+with both `ExecingProcess` and the standard `multiprocessing.Process`. For details and an example, see the linked code. Example for using one specific GPU:
+```python
+AsyncTask(func=process, name="GPU0 proc", env_update={"THEANO_FLAGS": "device=gpu0"}, mustExec=True)
+```
 
 On Windows, the multiprocessing module will anyway always do this, because there is no fork on Windows.
