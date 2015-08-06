@@ -30,7 +30,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
 * [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 * [theano-lstm](https://pypi.python.org/pypi/theano-lstm/0.0.15)
-* [Plato](https://github.com/petered/plato): A new API and deep learning library built on top of Theano.
+* [Plato](https://github.com/petered/plato): A new API and deep learning library built on top of Theano.  Includes MLPs, RBMs, Deep Belief Nets, LSTMs, Variational Autoencoders, etc.
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
