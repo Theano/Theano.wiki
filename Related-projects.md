@@ -15,6 +15,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
 * [sklearn-theano](http://sklearn-theano.github.io/): A sklearn interface for preprocessing using learnt models that use Theano.
 * [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
+* [Mariana](https://github.com/tariqdaouda/Mariana): A machine learning framework that aims at greatly simplifying the writing and handling of neural networks (Especially deep ones).
 * [Passage](https://github.com/IndicoDataSolutions/Passage): A little library for text analysis with RNNs.
 * [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
 * [GroundHog](https://github.com/lisa-groundhog/GroundHog/network): An RNN framework.
