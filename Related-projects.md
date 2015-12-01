@@ -37,6 +37,7 @@ This list is far from complete. Please feel free to add to this list!
 * [nnet-ts](https://github.com/hawk31/nnet-ts) Neural network architecture for time series forecasting.
 * [pyfolio](http://quantopian.github.io/pyfolio/) A Python library for performance and risk analysis of financial portfolios (use PyMC3 that use Theano)
 * [tmetrics](https://github.com/jonathanstrong/tmetrics) A collections of metrics and loss functions written in Theano
+* [pymanopt](https://github.com/j-towns/pymanopt) Manifold optimization using Theano for gradient (and Hessian) calculations, and code ported from [manopt](http://www.manopt.org/index.html) for the optimization.
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
