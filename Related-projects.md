@@ -48,6 +48,7 @@ This list is far from complete. Please feel free to add to this list!
 * [TreeLSTM](https://github.com/Azrael1/Seq-Gen/blob/master/models/prelim_models/model2.0/treelstm.py)
 * [Variational Recurrent Neural Networks](https://github.com/jych/nips2015_vrnn)
 * [Transfer Learning](https://github.com/hycis/transfer_learning)
+* [Neural network that can generate natural images](https://github.com/Newmu/dcgan_code)
 
 ### Applications
 * [2D Pose Estimation (ICLR 2014)](https://github.com/stencilman/deep_nets_iclr04): Learning Human Pose Estimation Features with Convolutional Networks (http://arxiv.org/abs/1312.7302). Includes code to download and process data, train and test the model.
