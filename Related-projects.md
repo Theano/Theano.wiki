@@ -38,6 +38,7 @@ This list is far from complete. Please feel free to add to this list!
 * [pyfolio](http://quantopian.github.io/pyfolio/) A Python library for performance and risk analysis of financial portfolios (use PyMC3 that use Theano)
 * [tmetrics](https://github.com/jonathanstrong/tmetrics) A collections of metrics and loss functions written in Theano
 * [pymanopt](https://github.com/j-towns/pymanopt) Manifold optimization using Theano for gradient (and Hessian) calculations, and code ported from [manopt](http://www.manopt.org/index.html) for the optimization.
+* [ELEKTRONN](http://elektronn.org/) A highly configurable toolkit with focus on high throughput analysis of large scale 2d and 3d images with convolutional neural networks e.g. in connectomics applications.
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
