@@ -32,7 +32,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
 * [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 * [theano-lstm](https://pypi.python.org/pypi/theano-lstm/0.0.15)
-* [Plato](https://github.com/petered/plato): A new API and deep learning library built on top of Theano.  Includes MLPs, RBMs, Deep Belief Nets, LSTMs, Variational Autoencoders, Difference Target Prop, etc.
+* [Plato](https://github.com/petered/plato): A simplified API and deep learning library built on top of Theano.  Includes MLPs, RBMs, Deep Belief Nets, LSTMs, Variational Autoencoders, Difference Target Prop, etc.  [Tutorial](https://rawgit.com/petered/plato/master/plato_tutorial.html)
 * [OpenDeep](http://opendeep.org/) a Torch-like modular framework built on Theano with included models for  CNNs, RBMs, RNNs, GSNs, LSTMs and more coming. Current status of the software is alpha.
 * [nnet-ts](https://github.com/hawk31/nnet-ts) Neural network architecture for time series forecasting.
 * [pyfolio](http://quantopian.github.io/pyfolio/) A Python library for performance and risk analysis of financial portfolios (use PyMC3 that use Theano)
