@@ -8,6 +8,7 @@ Items of interest:
 * [Windows 中文安装指南](wiki/Theano-Windows-中文安装指南(Chinese-Installation-Guidance-))Windows Installation Chinese Version
 * [Development News](wiki/DevNews)
 * Google Summer of Code
+  * [Google Summer of Code 2015 projects idea](wiki/GSoC2016)
   * [Google Summer of Code 2015 projects idea](wiki/GSoC2015)
   * [Google Summer of Code 2014 projects idea](wiki/GSoC2014)
   * [Google Summer of Code 2013 projects idea](wiki/GSoC2013)
