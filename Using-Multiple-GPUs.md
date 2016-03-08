@@ -1,3 +1,6 @@
+**You probably want to use [platoon](http://github.com/mila-udem/platoon/) for data parallelism or the new gpu back-end for [model parallelism](http://deeplearning.net/software/theano/tutorial/using_multi_gpu.html).**
+
+
 This page describes how to use Python's multiprocessing module to drive multiple GPUs, by spawning one  child process per GPU from a common parent.  The example provided uses two GPUs to fit [logistic regression](http://deeplearning.net/software/theano/tutorial/examples.html#a-real-example-logistic-regression) models, and demonstrates how to pack up and communicate both common and private arguments from the parent to the children.
 
 The key is to initialize theano specifying the CPU as the target device, and to later override the assigned device to a specified GPU.  According to a [discussion](https://groups.google.com/forum/?fromgroups#!topic/theano-users/YZ0Kt1KHaCY) on theano-users, this re-binding of devices can occur only once per process.  So this example would (probably) not work with threads, nor could it be used to do GPU switching.  
