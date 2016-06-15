@@ -17,24 +17,24 @@ This list is far from complete. Please feel free to add to this list!
 
 ### Libraries built on Theano
 
-* [Downhill](https://downhill.readthedocs.org/en/stable/index.html):  Provides algorithms for minimizing scalar loss for Theano functions.
-* [sklearn-theano](http://sklearn-theano.github.io/): A sklearn interface for preprocessing using learnt models that use Theano.
-* [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
-* [Mariana](https://github.com/tariqdaouda/Mariana): A machine learning framework that aims at greatly simplifying the writing and handling of neural networks (Especially deep ones).
-* [Passage](https://github.com/IndicoDataSolutions/Passage): A little library for text analysis with RNNs.
-* [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
-* [GroundHog](https://github.com/lisa-groundhog/GroundHog/network): An RNN framework.
-* [theano-rnn](https://github.com/bayerj/theano-rnn) [theano-rnn](https://github.com/gwtaylor/theano-rnn): Recurrent neural network implementation. (2 differents implementations)
-* [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
-* [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
-* [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
-* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
-* [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
-* [Theanet](https://github.com/rakeshvar/theanet): Theano based Convolutional Neural Network for image classification with Elastic Distortion & Noising of inputs, Dropout, Maxnorm Regularization, Softmax, Mixture of Gaussians outputs etc. 
 * [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks but there are extensions for RNNs including LSTMs.
    * [Lasagne 3rd party extensions and code](https://github.com/Lasagne/Lasagne/wiki/3rd-party-extensions-and-code)
 * [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
+* [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
+* [DeepMedic](https://github.com/Kamnitsask/deepmedic): or brain lesion segmentation based on a multi-scale 3D Deep Convolutional Neural Network
+* [sklearn-theano](http://sklearn-theano.github.io/): A sklearn interface for preprocessing using learnt models that use Theano.
+* [Downhill](https://downhill.readthedocs.org/en/stable/index.html):  Provides algorithms for minimizing scalar loss for Theano functions.
+* [Theano_lgpl](https://github.com/Theano/Theano_lgpl): Theano extension that use lgpl code. See that page for a list what is add.
+* [Mariana](https://github.com/tariqdaouda/Mariana): A machine learning framework that aims at greatly simplifying the writing and handling of neural networks (Especially deep ones).
+* [Passage](https://github.com/IndicoDataSolutions/Passage): A little library for text analysis with RNNs.
+* [PyAutoDiff](https://github.com/LowinData/pyautodiff): Automatic differentiation for NumPy code.
+* [theano-rnn](https://github.com/bayerj/theano-rnn) [theano-rnn](https://github.com/gwtaylor/theano-rnn): Recurrent neural network implementation. (2 differents implementations)
+* [Morb](https://github.com/benanne/morb): a modular RBM implementation in Theano
+* [MonteTheano](https://github.com/jaberg/MonteTheano): Sampling for directed graphical models, more probability distributions than in Theano itself.
+* [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
+* [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
+* [Theanet](https://github.com/rakeshvar/theanet): Theano based Convolutional Neural Network for image classification with Elastic Distortion & Noising of inputs, Dropout, Maxnorm Regularization, Softmax, Mixture of Gaussians outputs etc. 
 * [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 * [theano-lstm](https://pypi.python.org/pypi/theano-lstm/0.0.15)
 * [Plato](https://github.com/petered/plato): A simplified API and deep learning library built on top of Theano.  Includes MLPs, RBMs, Deep Belief Nets, LSTMs, Variational Autoencoders, Difference Target Prop, etc.  [Tutorial](https://rawgit.com/petered/plato/master/plato_tutorial.html)
@@ -44,6 +44,9 @@ This list is far from complete. Please feel free to add to this list!
 * [tmetrics](https://github.com/jonathanstrong/tmetrics) A collections of metrics and loss functions written in Theano
 * [pymanopt](https://github.com/j-towns/pymanopt) Manifold optimization using Theano for gradient (and Hessian) calculations, and code ported from [manopt](http://www.manopt.org/index.html) for the optimization.
 * [ELEKTRONN](http://elektronn.org/) A highly configurable toolkit with focus on high throughput analysis of large scale 2d and 3d images with convolutional neural networks e.g. in connectomics applications.
+* [deepy](https://github.com/zomux/deepy): a deep learning framework for designing models with complex architectures.
+* [Theano-Lights](https://github.com/Ivaylo-Popov/Theano-Lights): a research framework based on Theano providing implementation of several recent Deep learning models and a convenient training and test functionality
+
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
 * [Dropout](https://github.com/mdenil/dropout)
@@ -74,6 +77,7 @@ This list is far from complete. Please feel free to add to this list!
 
 ### Deprecated software 
 
+* [GroundHog](https://github.com/lisa-groundhog/GroundHog/network): An RNN framework.
 * [Pylearn2](https://github.com/lisa-lab/pylearn2): A machine learning library.
 * [DeepANN](https://github.com/glorotxa/DeepANN): Deep ANN implementation.
 * [TheanoConv3d2d](https://github.com/jaberg/TheanoConv3d2d): (Now integrated in Theano) A GPU-friendly 3D convolution implementation based on Conv2D.
