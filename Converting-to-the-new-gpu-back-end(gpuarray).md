@@ -8,3 +8,8 @@ This page describe how to use the new gpu back-end instead of the current/old on
    - Now most [pooling have most implementation on the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html) (except 3d pooling that is in a PR)
    - If others, check in the CPU interface, otherwise, you can probably change `theano.sandbox.cuda` to `theano.gpuarray`
 - Check that it still train and have the same speed (we don't expect problems, but it is better to be safe!)
+
+What to expect? 
+- Maybe a small run time speed up.
+- A compilation speed up.
+- Support for multiple dtype including float16 for many ops.
