@@ -12,4 +12,4 @@ This page describe how to use the new gpu back-end instead of the current/old on
 What to expect? 
 - Maybe a small run time speed up.
 - A compilation speed up.
-- Support for multiple dtype including float16 for many ops.
+- Support for multiple dtype including [float16](https://github.com/Theano/Theano/issues/2908) for many ops.
