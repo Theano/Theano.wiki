@@ -12,9 +12,8 @@ This page describe how to use the new gpu back-end instead of the current/old on
    - Now most [pooling have most implementation on the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html) (except 3d pooling that is in a PR)
    - If others, check in the CPU interface, otherwise, you can probably change `theano.sandbox.cuda` to `theano.gpuarray`
 - Check that it still train and have the same speed (we don't expect problems, but it is better to be safe!)
-- The new theano backend uses config.gpuarray.preallocate for GPU memory allocation. It is purportless for the old backend([CUDA backend]
-(http://deeplearning.net/software/theano_versions/dev/tutorial/using_gpu.html#cuda)
-).
+- The new theano backend uses `config.gpuarray.preallocate` for GPU memory allocation. It is purportless for the old backend([CUDA backend](http://deeplearning.net/software/theano_versions/dev/tutorial/using_gpu.html#cuda)).
+- Likewise, CUDA backend uses `config.lib.cnmem` for GPU memory allocation. 
 
 What to expect? 
 - Maybe a small run time speed up.
