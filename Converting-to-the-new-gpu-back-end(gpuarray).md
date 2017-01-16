@@ -3,9 +3,9 @@ This page describe how to use the new gpu back-end instead of the current/old on
 - Install [libgpuarray](http://deeplearning.net/software/libgpuarray/)
 - Use [Theano dev version](http://www.deeplearning.net/software/theano/install.html#bleeding-edge-install-instructions)
 - Use device=cuda or cuda0, ... instead of gpu.
-- conv3d2d, dnn_conv3d: use the new 3d abstract conv: theano.tensor.nnet.conv3d()
-- ddn_conv2d: use the 2d abstract conv: theano.tensor.nnet.conv2d()
-- dnn_pool: use the new 3d pooling interface. (It wasn't useful for 2d pooling): theano.tensor.signal.pool.pool_{2d,3d}
+- If you use: conv3d2d, dnn_conv3d, use the new 3d abstract conv: theano.tensor.nnet.conv3d()
+- If you use: ddn_conv2d: use the 2d abstract conv: theano.tensor.nnet.conv2d()
+- if you use: dnn_pool: use the new 3d pooling interface. (It wasn't useful for 2d pooling): theano.tensor.signal.pool.pool_{2d,3d}
 - grep for "import theano.sandbox.cuda" in your files.
    - If you find such import, they will need to be converted. In many cases, you can stop using a gpu interface and use the CPU interface. This will make your code work with CPU and both GPU back-end.
    - Now all [convolution are available on the CPU](http://deeplearning.net/software/theano/library/tensor/nnet/conv.html)
@@ -17,7 +17,7 @@ This page describe how to use the new gpu back-end instead of the current/old on
 
 What to expect? 
 - Maybe a small run time speed up.
-- Maybe a run time slow down if you are using one of the op not yet ported (we did 80-90%)
+- Maybe a run time slow down if you are using one of the op not yet ported (we did 95+%)
 - A compilation speed up.
 - Support for multiple dtype including [float16](https://github.com/Theano/Theano/issues/2908) for many ops.
 - cuDNN RNN wrapper.
