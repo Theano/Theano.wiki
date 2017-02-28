@@ -46,6 +46,7 @@ This list is far from complete. Please feel free to add to this list!
 * [ELEKTRONN](http://elektronn.org/) A highly configurable toolkit with focus on high throughput analysis of large scale 2d and 3d images with convolutional neural networks e.g. in connectomics applications.
 * [deepy](https://github.com/zomux/deepy): a deep learning framework for designing models with complex architectures.
 * [Theano-Lights](https://github.com/Ivaylo-Popov/Theano-Lights): a research framework based on Theano providing implementation of several recent Deep learning models and a convenient training and test functionality
+* [yann](http://www.yann.network): a research framework and a toolbox on convolutional neural networks based on Theano with helpful tutorials for students to learn from. 
 
 
 ### Models (not all models, only a few. Frameworks based on Theano have more)
