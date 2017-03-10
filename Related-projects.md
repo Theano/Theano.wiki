@@ -35,7 +35,7 @@ This list is far from complete. Please feel free to add to this list!
 * [Ape](https://github.com/mrocklin/ape)(status alpha): Theano/MPI bridge which will also try to statically schedule the operation onto heterogeneous hardware.
 * [Crino](https://github.com/jlerouge/crino): a neural-network library based on Theano
 * [Theanet](https://github.com/rakeshvar/theanet): Theano based Convolutional Neural Network for image classification with Elastic Distortion & Noising of inputs, Dropout, Maxnorm Regularization, Softmax, Mixture of Gaussians outputs etc. 
-* [Merlin](http://www.cstr.ed.ac.uk/projects/merlin/): Merlin is a toolkit for building Deep Neural Network models for statistical parametric speech synthesis.
+* [Merlin](https://github.com/CSTR-Edinburgh/merlin): Merlin is a toolkit for building Deep Neural Network models for statistical parametric speech synthesis.
 * [Kaldi+PDNN](https://www.cs.cmu.edu/~ymiao/kaldipdnn.html) Kaldi+PDNN builds state-of-the-art DNN acoustic models using the open-source Kaldi and PDNN toolkits
 * [theano-lstm](https://pypi.python.org/pypi/theano-lstm/0.0.15)
 * [Plato](https://github.com/petered/plato): A simplified API and deep learning library built on top of Theano.  Includes MLPs, RBMs, Deep Belief Nets, LSTMs, Variational Autoencoders, Difference Target Prop, etc.  [Tutorial](https://rawgit.com/petered/plato/master/plato_tutorial.html)
