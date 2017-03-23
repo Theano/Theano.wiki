@@ -1,4 +1,4 @@
-This page describe how to use the new gpu back-end instead of the current/old one.
+This page describes how to use the new gpu back-end instead of the current/old one.
 
 - Install [libgpuarray](http://deeplearning.net/software/libgpuarray/)
 - Use [Theano dev version](http://www.deeplearning.net/software/theano/install.html#bleeding-edge-install-instructions)
