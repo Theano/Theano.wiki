@@ -2,12 +2,12 @@ This page describes how to use the new gpu back-end instead of the current/old o
 
 - Install [libgpuarray](http://deeplearning.net/software/libgpuarray/)
 - Use [Theano dev version](http://www.deeplearning.net/software/theano/install.html#bleeding-edge-install-instructions)
-- Use device=cuda or cuda0, ... instead of gpu.
-- If you use: conv3d2d, dnn_conv3d, use the new 3d abstract conv: theano.tensor.nnet.conv3d()
-- If you use: dnn_conv2d: use the 2d abstract conv: theano.tensor.nnet.conv2d()
-- If you use: dnn_pool: use the new 3d pooling interface. (It wasn't useful for 2d pooling): theano.tensor.signal.pool.pool_{2d,3d}
-- If you use: dnn_batch_normalization_train() or dnn_batch_normalization_test(), use theano.tensor.nnet.bn.batch_normalization_{train,test} instead.
-- grep for "import theano.sandbox.cuda" in your files.
+- Use `device=cuda` or `cuda0`, ... instead of `gpu`.
+- If you use: `conv3d2d`, `dnn_conv3d`, use the new 3d abstract conv: `theano.tensor.nnet.conv3d()`
+- If you use: `dnn_conv2d`: use the 2d abstract conv: `theano.tensor.nnet.conv2d()`
+- If you use: `dnn_pool`: use the new 3d pooling interface. (It wasn't useful for 2d pooling): `theano.tensor.signal.pool.pool_{2d,3d}`
+- If you use: `dnn_batch_normalization_train()` or `dnn_batch_normalization_test()`, use `theano.tensor.nnet.bn.batch_normalization_{train,test}` instead.
+- grep for "`import theano.sandbox.cuda`" in your files.
    - If you find such import, they will need to be converted. In many cases, you can stop using a gpu interface and use the CPU interface. This will make your code work with CPU and both GPU back-end.
    - Now all [convolution are available on the CPU](http://deeplearning.net/software/theano/library/tensor/nnet/conv.html)
    - Now all [pooling are available the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html)
@@ -18,7 +18,7 @@ This page describes how to use the new gpu back-end instead of the current/old o
 
 What to expect? 
 - Maybe a small run time speed up.
-- Maybe a run time slow down if you are using one of the op not yet ported (we did 95+%)
+- Maybe a run time slow down if you are using one of the op not yet ported (we did 98+%)
 - A compilation speed up.
 - Support for multiple dtype including [float16](https://github.com/Theano/Theano/issues/2908) for many ops.
 - cuDNN RNN wrapper.
