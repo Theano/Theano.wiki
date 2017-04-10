@@ -1,7 +1,9 @@
 This page describes how to use the new gpu back-end instead of the current/old one.
 
-- Install [libgpuarray](http://deeplearning.net/software/libgpuarray/)
-- Use [Theano dev version](http://www.deeplearning.net/software/theano/install.html#bleeding-edge-install-instructions)
+- Installation:
+    - Install [libgpuarray](http://deeplearning.net/software/libgpuarray/)
+    - Use Theano last release (0.9) [Theano dev version](http://www.deeplearning.net/software/theano/install.html#bleeding-edge-install-instructions)
+    - Both are available with conda `conda install theano pygpu`
 - Use `device=cuda` or `cuda0`, ... instead of `gpu`.
 - If you use: `conv3d2d`, `dnn_conv3d`, use the new 3d abstract conv: `theano.tensor.nnet.conv3d()`
 - If you use: `dnn_conv2d`: use the 2d abstract conv: `theano.tensor.nnet.conv2d()`
