@@ -2,6 +2,7 @@ Welcome to the Theano wiki!
 
 Items of interest:
 
+* [Convert to the new GPU back-end](wiki/Converting-to-the-new-gpu-back-end%28gpuarray%29)
 * [Cookbook](wiki/Cookbook)
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
 * [Windows Installation](wiki/WindowsInstallation)
@@ -16,4 +17,3 @@ Items of interest:
 * [Using Multiple GPUs](https://github.com/Theano/Theano/wiki/Using-Multiple-GPUs)
 * [Sparse Implementation](wiki/Sparse) comparison/list of sparse CPU/GPU implementation.
 * [Servers](wiki/Servers)
-* [Convert to the new GPU back-end](wiki/Converting-to-the-new-gpu-back-end%28gpuarray%29)
