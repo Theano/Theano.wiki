@@ -23,6 +23,6 @@ What to expect?
 - Maybe a run time slow down if you are using one of the op not yet ported (we did 98+%)
 - A compilation speed up.
 - Support for multiple dtype including [float16](https://github.com/Theano/Theano/issues/2908) for many ops.
-- cuDNN RNN wrapper.
+- cuDNN RNN wrapper (It need that you use it manually)
 - float16 for storage (computation in float32 for now, so work even on non Pascal GPU) See https://github.com/Theano/Theano/issues/2908 for exact status.
 
