@@ -4,6 +4,13 @@ This page describes how to use the new gpu back-end instead of the current/old o
   - We *strongly* recommend that you use conda/anaconda to install Theano and pygpu, especially on Windows.
   - Both are available with conda `conda install theano pygpu`.
 
+### Windows cleanup:
+  - Remove any previous install of gcc/mingw.
+  - Remove Visual C++ for python (or any MSVC that you installed for Theano).
+  - Remove previous installs of Theano and Python.
+
+ Note that we only support clean install with conda/anaconda on windows.  You are welcome to try another configuration, but we won't help you make it work.
+
 ## Code changes:
   - If you use: `conv3d2d`, `dnn_conv3d`, replace with the new 3d abstract conv: `theano.tensor.nnet.conv3d()`
   - If you use: `dnn_conv2d`: replace with the 2d abstract conv: `theano.tensor.nnet.conv2d()`
