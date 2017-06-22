@@ -27,6 +27,7 @@ This page describes how to use the new gpu back-end instead of the current/old o
     * `nvcc.*`
     * `cuda.root`
     * `lib.cnmem` (replace by `gpuarray.preallocate`)
+      **Important**: The default changed to be faster, but cause more memory fragmentation. To keep the speed and remove the fragmentation, use the flag `gpuarray.preallocate=1` (or any value greater then 0, see the dot. To have the old default of Theano, use the flag: `gpuarray.preallocate=-1`
 
 ## Safety checks:
   - Check that it still trains and has the same speed (we don't expect problems, but it is better to be safe!)
