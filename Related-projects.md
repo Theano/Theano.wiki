@@ -3,8 +3,8 @@ This list is far from complete. Please feel free to add to this list!
 ### Parallelism
 * [Platoon](https://github.com/mila-udem/platoon) Multi-GPU mini-framework for Theano, single node.
 * [Theano-MPI](https://github.com/uoguelph-mlrg/Theano-MPI) Theano-MPI a distributed framework for training models built in Theano based on data-parallelism.
-* [Elephas](https://github.com/maxpumperla/elephas/) Distributed Deep Learning with Keras & Spark.
 * [synkhronos](https://github.com/astooke/synkhronos) Extension to Theano for multi-GPU data parallelism
+* [Elephas](https://github.com/maxpumperla/elephas/) Distributed Deep Learning with Keras & Spark.
 
 
 ### Cloud image
