@@ -17,7 +17,7 @@ This page describes how to use the new gpu back-end instead of the current/old o
   - If you use: `dnn_pool`: replace with the new 3d pooling interface. (It wasn't useful for 2d pooling): `theano.tensor.signal.pool.pool_{2d,3d}`
   - If you use: `dnn_batch_normalization_train()` or `dnn_batch_normalization_test()`, use `theano.tensor.nnet.bn.batch_normalization_{train,test}` instead.
   - grep for "`import theano.sandbox.cuda`" in your files.
-    - If you find such import, they will need to be converted. In many cases, you can stop using a gpu interface and use the CPU interface. This will make your code work with CPU and both GPU back-ends.
+    - If you find such import, they will need to be converted. In many cases, you can stop using a gpu interface and use the CPU interface. This will make your code work with both CPU and GPU back-ends.
     - Now all [convolution are available on the CPU](http://deeplearning.net/software/theano/library/tensor/nnet/conv.html)
     - Now all [pooling are available the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html)
     - If there are others, check in the CPU interface, otherwise, you can probably change `theano.sandbox.cuda` to `theano.gpuarray`
