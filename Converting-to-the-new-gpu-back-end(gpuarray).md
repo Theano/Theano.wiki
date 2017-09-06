@@ -19,7 +19,7 @@ This page describes how to use the new gpu back-end instead of the current/old o
   - grep for "`import theano.sandbox.cuda`" in your files.
     - If you find such import, they will need to be converted. In many cases, you can stop using a gpu interface and use the CPU interface. This will make your code work with both CPU and GPU back-ends.
     - Now all [convolution are available on the CPU](http://deeplearning.net/software/theano/library/tensor/nnet/conv.html)
-    - Now all [pooling are available the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html)
+    - Now all [pooling are available on the CPU](http://deeplearning.net/software/theano/library/tensor/signal/pool.html)
     - If there are others, check in the CPU interface, otherwise, you can probably change `theano.sandbox.cuda` to `theano.gpuarray`
 
 ## Config changes:
