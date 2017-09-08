@@ -7,9 +7,10 @@ This list is far from complete. Please feel free to add to this list!
 * [Elephas](https://github.com/maxpumperla/elephas/) Distributed Deep Learning with Keras & Spark.
 
 
-### Cloud image
+### Cloud image, VM or container
 
 * [Amazon GPU images](https://github.com/deeplearningparis/dl-machine)
+* [Docker container](https://github.com/nouiz/Theano-Docker)
 
 ### GUI based interface
 * [DIGITS](https://github.com/Lasagne/Lasagne/issues/874)
@@ -21,11 +22,11 @@ This list is far from complete. Please feel free to add to this list!
 * [Bare bones introduction to machine learning](https://github.com/Newmu/Theano-Tutorials)
 
 ### Libraries built on Theano
-* [rllab](https://github.com/rllab/rllab): rllab is a framework for developing and evaluating reinforcement learning algorithms, fully compatible with OpenAI Gym.
 * [Lasagne](https://github.com/benanne/Lasagne): a lightweight library to build and train neural networks in Theano, with a focus on feed-forward neural networks but there are extensions for RNNs including LSTMs.
    * [Lasagne 3rd party extensions and code](https://github.com/Lasagne/Lasagne/wiki/3rd-party-extensions-and-code)
-* [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
 * [Keras](https://github.com/fchollet/keras): a minimalist, highly modular neural network library in the spirit of Torch.
+* [rllab](https://github.com/rllab/rllab): rllab is a framework for developing and evaluating reinforcement learning algorithms, fully compatible with OpenAI Gym.
+* [Blocks](https://github.com/bartvm/blocks): a framework that helps you build neural network models on top of Theano.  Includes RNNs.
 * [PyMC 3.0](https://github.com/pymc-devs/pymc/tree/v3.0alpha): Bayesian statistical modeling and model fitting which focuses on advanced Markov chain Monte Carlo fitting algorithms.
 * [DeepMedic](https://github.com/Kamnitsask/deepmedic): or brain lesion segmentation based on a multi-scale 3D Deep Convolutional Neural Network
 * [sklearn-theano](http://sklearn-theano.github.io/): A sklearn interface for preprocessing using learnt models that use Theano.
