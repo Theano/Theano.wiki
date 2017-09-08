@@ -11,6 +11,9 @@ This list is far from complete. Please feel free to add to this list!
 
 * [Amazon GPU images](https://github.com/deeplearningparis/dl-machine)
 
+### GUI based interface
+* [DIGITS](https://github.com/Lasagne/Lasagne/issues/874)
+
 ### Tutorials and sample code
 
 * [Deep Learning Tutorials](https://github.com/lisa-lab/DeepLearningTutorials): A great intro to Theano. There's a [companion website](http://deeplearning.net/tutorial/gettingstarted.html).
