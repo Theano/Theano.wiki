@@ -1,3 +1,5 @@
+THIS IS OUTDATED DOCUMENTATION. See: https://github.com/Theano/Theano/wiki/Converting-to-the-new-gpu-back-end(gpuarray)
+
 = Overview =
 
 I've broken this guide into two steps:  (1)  installing PyCuda and dependencies and (2) installing Theano.  After (1) is done, (2) is relatively trivial.  Testing (1) also gives a "baseline" test that Cuda is working.
