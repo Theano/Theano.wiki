@@ -3,7 +3,7 @@ This page describes how to use the new gpu back-end instead of the current/old o
 ## Installation:
   - We *strongly* recommend that you use conda/anaconda to install Theano and pygpu, especially on Windows.
   - Both are available with conda `conda install theano pygpu`.
-  - RECOMMANDED: You can install the latest beta, release candidate or release like this `conda install -c mila-udem -c mila-udem/label/pre theano pygpu`
+  - RECOMMENDED: You can install the latest beta, release candidate or release like this `conda install -c mila-udem -c mila-udem/label/pre theano pygpu`
 
 ### Windows cleanup:
   - Remove any previous install of gcc/mingw.
