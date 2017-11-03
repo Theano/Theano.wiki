@@ -1,3 +1,5 @@
+[MILA will stop developing Theano.](https://groups.google.com/d/msg/theano-users/7Poq8BZutbY/rNCIfvAEAwAJ)
+
 This page describes how to use the new gpu back-end instead of the current/old one.
 
 ## Installation:
