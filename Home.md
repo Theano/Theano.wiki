@@ -5,6 +5,7 @@ Items of interest:
 * [Convert to the new GPU back-end](wiki/Converting-to-the-new-gpu-back-end%28gpuarray%29)
 * [Cookbook](wiki/Cookbook)
 * [Related projects](https://github.com/Theano/Theano/wiki/Related-projects)
+* Theano courses [website](https://skillcombo.com/)
 * [Windows Installation](wiki/WindowsInstallation)
 * [Windows 中文安装指南](wiki/Theano-Windows-中文安装指南(Chinese-Installation-Guidance-))Windows Installation Chinese Version
 * [Development News](wiki/DevNews)
