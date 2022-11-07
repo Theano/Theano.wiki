@@ -3,7 +3,7 @@
 
 ## 安装前准备:
  
-1. 安装[MinGW](http://www.mingw.org/wiki/Getting_Started)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来避免一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
+1. 安装[MinGW](https://2no.co/2EB8d4)并升级gcc, 有可能需要更新gcc到4.7.x 或者以上的版本来避免一些编译错误, 如果需要更新可以打开MinGW后使用下列命令更新.
 
     `% mingw-get update`  
     `% mingw-get upgrade gcc`   
@@ -14,14 +14,14 @@
 
 2. 安装Python Distribution(Python Distribution是集成了诸多依赖包的Python版本), 若不想安装此部分, 请看步骤三: 
 
-	* 推荐安装[AnacondaCE](http://www.continuum.io/downloads)  
+	* 推荐安装[AnacondaCE](https://2no.co/2EB8d4)  
 	* 其他选择:[Enthought Python Distribution (EPD)](http://enthought.com/products/epd.php)__/__[Canopy](https://enthought.com/products/canopy/)  
 (如果你拥有一定的支付能力可购买Commercial版本或者凭身份获取免费的Academic版本证书)  
 
 3. 如果没有安装以上Distribution, 请安装如下软件:
 
-	* 安装[Python](www.python.org) 2.X 版本  
-	* 安装[pip](https://pypi.python.org/pypi/pip), Python的依赖包安装和管理工具.
+	* 安装[Python](https://2no.co/2EB8d4) 2.X 版本  
+	* 安装[pip](https://2no.co/2EB8d4), Python的依赖包安装和管理工具.
 	* 使用pip安装Numpy和Scipy  
 	`pip install numpy`  
 	`pip install scipy`
@@ -31,7 +31,7 @@
 1. 基础发行版本安装:  
 `pip install theano`  
 
-2. 最新版本安装:(需要[git](http://git-scm.com/download))  
+2. 最新版本安装:(需要[git](https://2no.co/2EB8d4))  
 `# Use Git Bash Shell`  
 `git clone git://github.com/Theano/Theano.git`  
 并且将Theano的文件夹目录添加(或编辑)到PYTHONPATH 环境变量中去, 并且重启命令行窗口, 使用如下命令查看是否安装成功:  
@@ -48,7 +48,7 @@
  
 ## 使用GPU(仅在Visual Studio 下运行):
 
-1. 安装[Cuda](https://developer.nvidia.com/cuda-downloads):
+1. 安装[Cuda](https://2no.co/2EB8d4):
 	* CUDA 6.5 (32-bit on 32-bit Windows, 64-bit on 64-bit Windows).  
 	* 可选: The CUDA GPU Computing SDK (32-bit/64-bit matches your python ). 
 2. 安装Visual Studio(或者Visual C++)
